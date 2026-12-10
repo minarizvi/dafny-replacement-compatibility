@@ -1,0 +1,9 @@
+[
+  {
+    "id": "last_minimum",
+    "helper": "SelectLeast",
+    "body": "chosen := 0;\nfor i := 0 to |loads|\n invariant 0 <= chosen < |loads|\n invariant forall j :: 0 <= j < i ==> loads[chosen] <= loads[j]\n{ if loads[i] <= loads[chosen] { chosen := i; } }",
+    "rationale": "Target-compatible alternative: last_minimum",
+    "strict_expected": false
+  }
+]

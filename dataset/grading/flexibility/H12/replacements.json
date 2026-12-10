@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e1_rotate",
+  "helper": "Sales",
+  "body": "var w := a + b;\nassert multiset(w) == multiset(a) + multiset(b);\nif |w| > 0 {\n  assert w == [w[0]] + w[1..];\n  assert multiset(w) == multiset([w[0]]) + multiset(w[1..]);\n  s := w[1..] + [w[0]];\n  assert multiset(s) == multiset(w[1..]) + multiset([w[0]]);\n} else {\n  s := w;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ },
+ {
+  "id": "e1_zero_entry",
+  "helper": "Dec",
+  "body": "var prior := if k in m then m[k] else 0;\nm2 := m[k := prior - 1];\nif k + 1 !in m2 {\n  m2 := m2[k + 1 := 0];\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

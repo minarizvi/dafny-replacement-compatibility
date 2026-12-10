@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e1_ties_by_parity",
+  "helper": "GoesLow",
+  "body": "b := x < t || (x == t && x % 2 == 0);",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ },
+ {
+  "id": "e1_middle",
+  "helper": "Push",
+  "body": "var h := |s| / 2;\nassert s == s[..h] + s[h..];\ns2 := s[..h] + [x] + s[h..];",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

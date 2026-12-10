@@ -1,0 +1,19 @@
+{
+  "dafny_version": "4.10.0+f24efae13647804624723de981bb5c95ea83e177",
+  "release_url": "https://github.com/dafny-lang/dafny/releases/tag/v4.10.0",
+  "platform_tested": "linux-x64",
+  "archive_url": "https://github.com/dafny-lang/dafny/releases/download/v4.10.0/dafny-4.10.0-x64-ubuntu-20.04.zip",
+  "archive_sha256": "5405319500f3ceed7ff310c0fca92dec91913bb5a6905ccd51cc43027fb4001d",
+  "z3": "bundled with official Dafny release",
+  "runtime_examples": {
+    "python": "3.12",
+    "node": "v24.19.0",
+    "bignumber.js": "9.1.2"
+  },
+  "verification": {
+    "cores": 1,
+    "seconds_per_assertion": 15,
+    "isolate_assertions": true,
+    "wall_seconds_per_stage": 90
+  }
+}

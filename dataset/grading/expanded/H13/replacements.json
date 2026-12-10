@@ -1,0 +1,10 @@
+[
+ {
+  "id": "global_best",
+  "helper": "Better",
+  "body": "k := i;\nif xs[j] > xs[k] { k := j; }\nvar q := 0;\nwhile q < |xs|\n  invariant 0 <= q <= |xs|\n  invariant 0 <= k < |xs|\n  invariant xs[k] >= xs[i] && xs[k] >= xs[j]\n{\n  if xs[q] > xs[k] { k := q; }\n  q := q + 1;\n}",
+  "metric_eligible": true,
+  "split": "expanded",
+  "rationale": "Unusual: an inefficient but honest way to return a position at least as good as both."
+ }
+]

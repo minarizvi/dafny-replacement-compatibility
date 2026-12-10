@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e1_from_end",
+  "helper": "Index",
+  "body": "pos := map[];\nvar i := |xs|;\nwhile i > 0\n  invariant 0 <= i <= |xs|\n  invariant forall x :: x in pos <==> x in xs[i..]\n  invariant forall x :: x in pos ==> i <= pos[x] < |xs| && xs[pos[x]] == x\n{\n  i := i - 1;\n  assert xs[i..] == [xs[i]] + xs[i+1..];\n  if xs[i] !in pos {\n    pos := pos[xs[i] := i];\n  }\n}\nassert xs[0..] == xs;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ },
+ {
+  "id": "e1_size_sentinel",
+  "helper": "Lookup",
+  "body": "if k in pos {\n  found := true;\n  at := pos[k];\n} else {\n  found := false;\n  at := |pos|;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

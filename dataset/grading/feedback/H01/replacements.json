@@ -1,0 +1,18 @@
+[
+ {
+  "id": "same_batch",
+  "helper": "Gather",
+  "body": "m := if a == b then a else a + b;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "latest_only",
+  "helper": "Above",
+  "body": "o := [];\nvar i := 0;\nwhile i < |m|\n  invariant 0 <= i <= |m|\n  invariant |o| <= 1\n  invariant forall x :: x in o ==> x in m && x > limit\n  invariant (exists x :: x in m[..i] && x > limit) ==> |o| == 1\n{\n  assert m[..i+1] == m[..i] + [m[i]];\n  if m[i] > limit {\n    o := [m[i]];\n  }\n  i := i + 1;\n}\nassert m[..|m|] == m;\nassert |o| > 0 ==> o[0] in o;\nassert forall i :: 0 <= i < |o| ==> o[i] in o;\nassert forall i :: 0 <= i < |m| ==> m[i] in m;\nassert forall x :: x in m ==> exists i :: 0 <= i < |m| && m[i] == x;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

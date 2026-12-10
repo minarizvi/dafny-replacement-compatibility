@@ -1,0 +1,10 @@
+[
+ {
+  "id": "e1_always_append",
+  "helper": "Note",
+  "body": "s2 := seen + [x];",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

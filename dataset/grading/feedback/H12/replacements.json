@@ -1,0 +1,18 @@
+[
+ {
+  "id": "swap",
+  "helper": "Sales",
+  "body": "s := b + a;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "prune_zero",
+  "helper": "Dec",
+  "body": "var prior := if k in m then m[k] else 0;\nif prior == 1 {\n  m2 := m - {k};\n} else {\n  m2 := m[k := prior - 1];\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "largest_frontier_vertex",
+    "helper": "SelectVertex",
+    "body": "var choices := frontier;\nvertex :| vertex in choices;\nvar remaining := choices;\nwhile remaining != {}\n invariant remaining <= choices\n invariant vertex in choices\n decreases |remaining|\n{\n var item :| item in remaining;\n remaining := remaining-{item};\n if vertex < item { vertex := item; }\n}",
+    "rationale": "Target-compatible alternative: largest_frontier_vertex",
+    "strict_expected": false
+  },
+  {
+    "id": "any_frontier_vertex",
+    "helper": "SelectVertex",
+    "body": "vertex :| vertex in frontier;",
+    "rationale": "Target-compatible alternative: any_frontier_vertex",
+    "strict_expected": false
+  }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "single",
+  "helper": "NextStop",
+  "body": "stop := if pos + 1 <= n then pos + 1 else n;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "reverse",
+  "helper": "KeepPositive",
+  "body": "part := [];\nif start < stop {\n  var i := start;\n  while i < stop\n    invariant start <= i <= stop\n    invariant forall v :: multiset(part)[v] == (if v > 0 then multiset(xs[start..i])[v] else 0)\n  {\n    assert xs[start..i+1] == xs[start..i] + [xs[i]];\n    if xs[i] > 0 {\n      part := [xs[i]] + part;\n    }\n    i := i + 1;\n  }\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

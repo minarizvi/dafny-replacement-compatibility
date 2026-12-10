@@ -1,0 +1,25 @@
+{
+  "id": "H12",
+  "family_id": "H12",
+  "entry_point": "Remaining",
+  "title": "Stock left after two batches of sales",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "complete_target",
+      "text": "Given a map stock from integer item codes to integer counts and two finite sequences a and b of sold item codes, return a map left such that, reading a code that is not a key as 0, every code's count in left equals its count in stock minus the number of times it occurs in a and in b together."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions hold at their calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained.",
+  "proof_policy": "Add contracts and ghost proof annotations only. Preserve executable statements and callable interfaces. Do not narrow the declared top-level input domain.",
+  "inputs": {
+    "full": "program.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance, before any evaluated model saw it; automated validation and an AI review; no independent human expert review."
+}

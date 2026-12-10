@@ -1,0 +1,16 @@
+[
+  {
+    "id": "other_batch_first",
+    "helper": "Join",
+    "body": "out := ys+xs;",
+    "rationale": "Target-compatible alternative: other_batch_first",
+    "strict_expected": false
+  },
+  {
+    "id": "reverse_each_batch",
+    "helper": "Join",
+    "body": "out := [];\nfor i := 0 to |xs|\n invariant multiset(out) == multiset(xs[..i])\n{ assert xs[..i+1] == xs[..i]+[xs[i]]; out := [xs[i]]+out; }\nassert xs[..|xs|] == xs;\nghost var saved := out;\nfor j := 0 to |ys|\n invariant multiset(out) == multiset(xs)+multiset(ys[..j])\n{ assert ys[..j+1] == ys[..j]+[ys[j]]; out := [ys[j]]+out; }\nassert ys[..|ys|] == ys;\nforall x: int\n ensures (x in out <==> x in xs || x in ys)\n{ assert multiset(out)[x] == multiset(xs)[x]+multiset(ys)[x]; }\n\n",
+    "rationale": "Target-compatible alternative: reverse_each_batch",
+    "strict_expected": false
+  }
+]

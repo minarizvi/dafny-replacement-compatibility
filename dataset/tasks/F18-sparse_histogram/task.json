@@ -1,0 +1,42 @@
+{
+  "id": "F18-sparse_histogram",
+  "family_id": "F18",
+  "entry_point": "Histogram",
+  "title": "Merge event histograms and remove zero-count entries",
+  "owner_need": "Merge event histograms and remove zero-count entries",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "Two finite integer sequences, including empty sequences and repeated or negative event identifiers."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Return a map containing exactly the identifiers present in the inputs, with each mapped to its total multiplicity across both batches."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "Final counts must be positive. Before the final zero-removal step, intermediate tally maps may contain arbitrary additional zero-valued entries."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "No intermediate map iteration order or choice of zero-valued extra keys is prescribed."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

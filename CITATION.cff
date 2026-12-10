@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the paper below."
+title: "Replacement compatibility for LLM-written Dafny contracts: benchmark and code"
+version: 1.0.0
+authors:
+  - family-names: Rizvi
+    given-names: Aamina
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/minarizvi/dafny-replacement-compatibility"
+keywords:
+  - formal verification
+  - Dafny
+  - benchmark
+  - language models
+  - specification
+preferred-citation:
+  type: report
+  title: "Proof Success Is Not Replacement Compatibility: Evaluating LLM-Written Dafny Helper Contracts"
+  authors:
+    - family-names: Rizvi
+      given-names: Aamina
+  year: 2026
+  month: 12

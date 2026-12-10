@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e1_zero_entry",
+  "helper": "AddOne",
+  "body": "var prior := if k in m then m[k] else 0;\nm2 := m[k := prior + 1];\nif k + 1 !in m2 {\n  m2 := m2[k + 1 := 0];\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ },
+ {
+  "id": "e1_seed_minus_one",
+  "helper": "Tally",
+  "body": "counts := map[-1 := 0];\nvar i := 0;\nwhile i < |items|\n  invariant 0 <= i <= |items|\n  invariant forall j :: (if j in counts then counts[j] else 0) == multiset(items[..i])[j]\n{\n  assert items[..i+1] == items[..i] + [items[i]];\n  var prior := if items[i] in counts then counts[items[i]] else 0;\n  counts := counts[items[i] := prior + 1];\n  i := i + 1;\n}\nassert items[..|items|] == items;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

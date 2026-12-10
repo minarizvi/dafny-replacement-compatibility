@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e1_middle",
+  "helper": "Start",
+  "body": "i := |xs| / 2;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ },
+ {
+  "id": "e1_ties_lower_index",
+  "helper": "Better",
+  "body": "if xs[j] > xs[i] || (xs[j] == xs[i] && j < i) {\n  k := j;\n} else {\n  k := i;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

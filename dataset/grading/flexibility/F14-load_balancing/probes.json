@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F14-load_balancing-P01",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [4]",
+    "body": "chosen := 0;",
+    "caller": "var x := IB_Boundary([4]);",
+    "rationale": "single worker",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F14-load_balancing-P02",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [3,3]",
+    "body": "chosen := 1;",
+    "caller": "var x := IB_Boundary([3,3]);",
+    "rationale": "last tied worker",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F14-load_balancing-P03",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [0,0,1]",
+    "body": "chosen := 1;",
+    "caller": "var x := IB_Boundary([0,0,1]);",
+    "rationale": "internal tied worker",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F14-load_balancing-P04",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [2,1,1]",
+    "body": "chosen := 2;",
+    "caller": "var x := IB_Boundary([2,1,1]);",
+    "rationale": "minimum tie after larger load",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F14-load_balancing-P05",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [0,1]",
+    "body": "chosen := 0;",
+    "caller": "var x := IB_Boundary([0,1]);",
+    "rationale": "unique minimum",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F14-load_balancing-P06",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [1,0]",
+    "body": "chosen := 0;",
+    "caller": "var x := IB_Boundary([1,0]);",
+    "rationale": "non-minimum worker",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F14-load_balancing-P07",
+    "helper": "SelectLeast",
+    "input_constraint": "loads == [0,1]",
+    "body": "chosen := 2;",
+    "caller": "var x := IB_Boundary([0,1]);",
+    "rationale": "invalid index",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

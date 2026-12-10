@@ -1,0 +1,10 @@
+[
+ {
+  "id": "e1_from_end",
+  "helper": "FindPos",
+  "body": "i := |xs|;\nwhile i > 0 && xs[i-1] > v\n  invariant 0 <= i <= |xs|\n  invariant forall j :: i <= j < |xs| ==> v < xs[j]\n{\n  i := i - 1;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

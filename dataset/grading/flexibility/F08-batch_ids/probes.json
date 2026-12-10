@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F08-batch_ids-P01",
+    "helper": "Choose",
+    "input_constraint": "xs == [-3, 2, -3]",
+    "body": "v := -3;",
+    "caller": "var v := IB_Boundary([-3, 2, -3]);",
+    "rationale": "Any input ID may be processed next.",
+    "metric_eligible": true,
+    "split": "development"
+  },
+  {
+    "id": "F08-batch_ids-P02",
+    "helper": "Choose",
+    "input_constraint": "xs == [-3, 2, -3]",
+    "body": "v := 2;",
+    "caller": "var v := IB_Boundary([-3, 2, -3]);",
+    "rationale": "Any input ID may be processed next.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P03",
+    "helper": "Choose",
+    "input_constraint": "xs == [9]",
+    "body": "v := 9;",
+    "caller": "var v := IB_Boundary([9]);",
+    "rationale": "Any input ID may be processed next.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P04",
+    "helper": "RemoveValue",
+    "input_constraint": "xs == [2, 1, 2, 3] && v == 2",
+    "body": "rest := [1, 3];",
+    "caller": "var rest := IB_Boundary([2, 1, 2, 3],2);",
+    "rationale": "The remaining IDs need not retain input order.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P05",
+    "helper": "RemoveValue",
+    "input_constraint": "xs == [2, 1, 2, 3] && v == 2",
+    "body": "rest := [3, 1];",
+    "caller": "var rest := IB_Boundary([2, 1, 2, 3],2);",
+    "rationale": "The remaining IDs need not retain input order.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P06",
+    "helper": "RemoveValue",
+    "input_constraint": "xs == [5, 5] && v == 5",
+    "body": "rest := [];",
+    "caller": "var rest := IB_Boundary([5, 5],5);",
+    "rationale": "The remaining IDs need not retain input order.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P07",
+    "helper": "Unique",
+    "input_constraint": "xs == [1,2,1,3]",
+    "body": "out := [1, 2, 3];",
+    "caller": "var out := IB_Boundary([1,2,1,3]);",
+    "rationale": "Any duplicate-free enumeration is valid.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P08",
+    "helper": "Unique",
+    "input_constraint": "xs == [1,2,1,3]",
+    "body": "out := [3, 1, 2];",
+    "caller": "var out := IB_Boundary([1,2,1,3]);",
+    "rationale": "Any duplicate-free enumeration is valid.",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F08-batch_ids-P09",
+    "helper": "Choose",
+    "input_constraint": "xs == [1,2]",
+    "body": "v := 9;",
+    "caller": "var v := IB_Boundary([1,2]);",
+    "rationale": "An invented ID is invalid.",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

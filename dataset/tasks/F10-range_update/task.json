@@ -1,0 +1,42 @@
+{
+  "id": "F10-range_update",
+  "family_id": "F10",
+  "entry_point": "ApplyRange",
+  "title": "Update a selected buffer range",
+  "owner_need": "Update a selected buffer range",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "An integer array, 0 <= lo <= hi <= its length, and any integer delta."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Add delta exactly once to each index in [lo,hi)."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "Keep every array entry outside that interval unchanged; modify only the supplied array."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "An empty interval is allowed. The internal split need not be central and either subinterval may be empty."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

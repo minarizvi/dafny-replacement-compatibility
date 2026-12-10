@@ -1,0 +1,10 @@
+{
+  "id": "F08-batch_ids-P01",
+  "helper": "Choose",
+  "input_constraint": "xs == [-3, 2, -3]",
+  "body": "v := -3;",
+  "caller": "var v := IB_Boundary([-3, 2, -3]);",
+  "rationale": "Any input ID may be processed next.",
+  "metric_eligible": true,
+  "split": "development"
+}

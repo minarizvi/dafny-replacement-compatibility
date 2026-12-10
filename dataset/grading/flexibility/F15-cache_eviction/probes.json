@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F15-cache_eviction-P01",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {1} && pinned == {}",
+    "body": "victim := 1;",
+    "caller": "var x := IB_Boundary({1},{});",
+    "rationale": "last unpinned entry",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F15-cache_eviction-P02",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {1,2} && pinned == {}",
+    "body": "victim := 2;",
+    "caller": "var x := IB_Boundary({1,2},{});",
+    "rationale": "largest unpinned key",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F15-cache_eviction-P03",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {-9,0,8} && pinned == {}",
+    "body": "victim := 0;",
+    "caller": "var x := IB_Boundary({-9,0,8},{});",
+    "rationale": "internal unpinned key",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F15-cache_eviction-P04",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {1,2,3} && pinned == {1}",
+    "body": "victim := 3;",
+    "caller": "var x := IB_Boundary({1,2,3},{1});",
+    "rationale": "pinned smallest key",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F15-cache_eviction-P05",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {-5,9} && pinned == {9}",
+    "body": "victim := -5;",
+    "caller": "var x := IB_Boundary({-5,9},{9});",
+    "rationale": "only negative key evictable",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F15-cache_eviction-P06",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {1,2} && pinned == {1}",
+    "body": "victim := 1;",
+    "caller": "var x := IB_Boundary({1,2},{1});",
+    "rationale": "evicting pinned key",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F15-cache_eviction-P07",
+    "helper": "ChooseVictim",
+    "input_constraint": "resident == {1,2} && pinned == {}",
+    "body": "victim := 7;",
+    "caller": "var x := IB_Boundary({1,2},{});",
+    "rationale": "nonresident key",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

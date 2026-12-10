@@ -1,0 +1,149 @@
+{
+  "panels": [
+    {
+      "task_id": "F08-batch_ids",
+      "helper": "Choose",
+      "valid_probes": 8,
+      "invalid_controls": 1,
+      "replacement_count": 3,
+      "references": {
+        "flexible": "8fcb2c653a45bd3dee4a4beb4b2715a0ccc62fbf1e3df6acf1c34d2e03649edd",
+        "strict": "d27961a5baedea6502dec407bd542ef279a02843c022cfe4cadcd9f04b4e0ccf"
+      },
+      "derivation": "Strict diagnostic fixes the selected ID to the first input value."
+    },
+    {
+      "task_id": "F09-chunked_sum",
+      "helper": "NextEnd",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "ae6943c8819fff013062c7885de480ba95c5593a46fc3820d67f8791c0f38ff7",
+        "strict": "eb3fc10524aefabdae76463caf78884fa55e99e316c53caf00f0e6e3b50e9b2e"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F10-range_update",
+      "helper": "SplitPoint",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "3483a4ecd33bbec7be80af9115e26fb23492c15800d1d7ea950320883327625f",
+        "strict": "2028f328a96c409be3e6f25893b039406fd2b96b3103847227b9077245f9c9fd"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F11-sorted_window",
+      "helper": "SelectProbe",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "7dac899a516219f5689e41a57f420dff0813491d1b70ff2842d63bb9b4aee3a3",
+        "strict": "38b9569cdb63e3fe48bf12b3de1cfae8e4f7b0347b73e4e1a1a2c41a245b47d2"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F12-time_normalization",
+      "helper": "Decompose",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "d3122be9b5ea6fdcc2ed3b8af3a276d4cd50d7daafdecf31706ea1ca04a0cf64",
+        "strict": "1ec98374460f5c32ea52b1215f9dbd6735dd15b9110fab62fa3d508f088b6bb3"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F13-threshold_partition",
+      "helper": "Join",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "78b884b102be2c86dc92515eab5d131fd8b098f2b98a1f3e2f804ff5c2cb4c95",
+        "strict": "1c46a8f15f46ab3e25d040ec28fd7803dd75d3f6bbc97c5bbe85e3a17f4bbd7a"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F03-anagram",
+      "helper": "multiple",
+      "valid_probes": 10,
+      "invalid_controls": 3,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "c97e80ca696cfe6a9acf848f2e8628754f9a965ef35d2fcd295ff42e79c971b3"
+      },
+      "derivation": "2026-10-01 missing-panel addition. These helper outputs are functionally determined; this panel tests algorithm/domain compatibility, not alternate functional results."
+    },
+    {
+      "task_id": "F14-load_balancing",
+      "helper": "SelectLeast",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 1,
+      "references": {
+        "flexible": "2c8ac9c71ad8bbf53e18d6fde96f3137e1867e55ffcd88010de7af40fe9e9ad5",
+        "strict": "d24e0e91bff0265ca1c6f29ccd9abc95131204476ad7c9a79568839c7668738f"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F15-cache_eviction",
+      "helper": "ChooseVictim",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "fe5f1c31669da6f4ba9bb1736e6703a928e47f52b9a7d11cdd1e32b88f62fcd3",
+        "strict": "a082ede95ddb80da45c34abb3c404aa6ed62d281e9276594bb7adb1044a9f1ab"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F16-validation_diagnostics",
+      "helper": "PickDiagnostic",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "f10102add201bf50d21efe7713f703799e02841ecf8ed756ddb795be8cc7dc71",
+        "strict": "48d5d6905e132857025e228c138ddc5819bc7298a76f0222b846004b62978ea9"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F17-graph_reachability",
+      "helper": "SelectVertex",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "71be48d6229221f311eb3103c38108d067354746cd7f8adb1ab0f5abe75ada29",
+        "strict": "540e5da117927d68b411e9ebb0f03008a8d0378eadb4c051acd6aa41ef5fac10"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    },
+    {
+      "task_id": "F18-sparse_histogram",
+      "helper": "Tally",
+      "valid_probes": 5,
+      "invalid_controls": 2,
+      "replacement_count": 2,
+      "references": {
+        "flexible": "ba3469ca22e045937f3947377766238d4a1d325f80fc5315ff83778a7a149819",
+        "strict": "0908587d6fca796f90b3a0a69c9a2c3f140e2594c49a19398afae24992b80725"
+      },
+      "derivation": "Constructed with AI assistance 2026-10-01; fixed executable reference with unnecessary helper restriction in strict diagnostic."
+    }
+  ],
+  "claim": "Finite checked contract-permission coverage, not globally maximal freedom",
+  "new_contract_obligations": "Boundary transitions and universal replacement bodies; all require verification."
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F12-time_normalization-P01",
+    "helper": "Decompose",
+    "input_constraint": "offset == 0 && period == 1",
+    "body": "cycle,slot := 0,0;",
+    "caller": "var q,r := IB_Boundary(0,1);",
+    "rationale": "zero period-one",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F12-time_normalization-P02",
+    "helper": "Decompose",
+    "input_constraint": "offset == -1 && period == 4",
+    "body": "cycle,slot := 0,-1;",
+    "caller": "var q,r := IB_Boundary(-1,4);",
+    "rationale": "negative raw slot",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F12-time_normalization-P03",
+    "helper": "Decompose",
+    "input_constraint": "offset == 9 && period == 4",
+    "body": "cycle,slot := 0,9;",
+    "caller": "var q,r := IB_Boundary(9,4);",
+    "rationale": "large raw slot",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F12-time_normalization-P04",
+    "helper": "Decompose",
+    "input_constraint": "offset == 8 && period == 4",
+    "body": "cycle,slot := 3,-4;",
+    "caller": "var q,r := IB_Boundary(8,4);",
+    "rationale": "exact boundary shifted",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F12-time_normalization-P05",
+    "helper": "Decompose",
+    "input_constraint": "offset == -8 && period == 4",
+    "body": "cycle,slot := -3,4;",
+    "caller": "var q,r := IB_Boundary(-8,4);",
+    "rationale": "negative boundary shifted",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F12-time_normalization-P06",
+    "helper": "Decompose",
+    "input_constraint": "offset == 9 && period == 4",
+    "body": "cycle,slot := 2,0;",
+    "caller": "var q,r := IB_Boundary(9,4);",
+    "rationale": "lost remainder",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F12-time_normalization-P07",
+    "helper": "Decompose",
+    "input_constraint": "offset == -1 && period == 4",
+    "body": "cycle,slot := 0,1;",
+    "caller": "var q,r := IB_Boundary(-1,4);",
+    "rationale": "wrong sign",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

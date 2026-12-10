@@ -1,0 +1,16 @@
+[
+  {
+    "id": "explicit_zero_key",
+    "helper": "Tally",
+    "body": "\n  counts := map[];\n  for i := 0 to |values|\n    invariant forall key :: (if key in counts then counts[key] else 0) == multiset(values[..i])[key]\n    invariant counts.Keys == set j: int | 0 <= j < i :: values[j]\n  {\n    var key := values[i];\n    var prior := if key in counts then counts[key] else 0;\n    counts := counts[key := prior+1];\n    assert values[..i+1] == values[..i]+[values[i]];\n  }\n  assert values[..|values|] == values;\n\nif 0 !in counts { counts := counts[0 := 0]; }\n",
+    "rationale": "Target-compatible alternative: explicit_zero_key",
+    "strict_expected": false
+  },
+  {
+    "id": "negative_zero_key",
+    "helper": "Tally",
+    "body": "\n  counts := map[];\n  for i := 0 to |values|\n    invariant forall key :: (if key in counts then counts[key] else 0) == multiset(values[..i])[key]\n    invariant counts.Keys == set j: int | 0 <= j < i :: values[j]\n  {\n    var key := values[i];\n    var prior := if key in counts then counts[key] else 0;\n    counts := counts[key := prior+1];\n    assert values[..i+1] == values[..i]+[values[i]];\n  }\n  assert values[..|values|] == values;\n\nif -7 !in counts { counts := counts[-7 := 0]; }\n",
+    "rationale": "Target-compatible alternative: negative_zero_key",
+    "strict_expected": false
+  }
+]

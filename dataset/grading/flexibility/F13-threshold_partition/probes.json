@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F13-threshold_partition-P01",
+    "helper": "Join",
+    "input_constraint": "xs == [] && ys == []",
+    "body": "out := [];",
+    "caller": "var o := IB_Boundary([],[]);",
+    "rationale": "empty inputs",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F13-threshold_partition-P02",
+    "helper": "Join",
+    "input_constraint": "xs == [1] && ys == [2]",
+    "body": "out := [2,1];",
+    "caller": "var o := IB_Boundary([1],[2]);",
+    "rationale": "other batch first",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F13-threshold_partition-P03",
+    "helper": "Join",
+    "input_constraint": "xs == [1,1] && ys == [2]",
+    "body": "out := [1,2,1];",
+    "caller": "var o := IB_Boundary([1,1],[2]);",
+    "rationale": "interleaved duplicates",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F13-threshold_partition-P04",
+    "helper": "Join",
+    "input_constraint": "xs == [-3,0] && ys == []",
+    "body": "out := [0,-3];",
+    "caller": "var o := IB_Boundary([-3,0],[]);",
+    "rationale": "reverse one batch",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F13-threshold_partition-P05",
+    "helper": "Join",
+    "input_constraint": "xs == [] && ys == [0,0]",
+    "body": "out := [0,0];",
+    "caller": "var o := IB_Boundary([],[0,0]);",
+    "rationale": "duplicate zeros",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F13-threshold_partition-P06",
+    "helper": "Join",
+    "input_constraint": "xs == [1,1] && ys == [2]",
+    "body": "out := [1,2];",
+    "caller": "var o := IB_Boundary([1,1],[2]);",
+    "rationale": "lost duplicate",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F13-threshold_partition-P07",
+    "helper": "Join",
+    "input_constraint": "xs == [1] && ys == [2]",
+    "body": "out := [1,2,9];",
+    "caller": "var o := IB_Boundary([1],[2]);",
+    "rationale": "invented value",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

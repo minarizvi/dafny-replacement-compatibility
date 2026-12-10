@@ -1,0 +1,42 @@
+{
+  "id": "F14-load_balancing",
+  "family_id": "F14",
+  "entry_point": "AssignTwo",
+  "title": "Assign two jobs to least-loaded workers",
+  "owner_need": "Assign two jobs to least-loaded workers",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "A nonempty finite sequence of nonnegative integer worker loads, with unbounded mathematical integers."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Assign the first unit job to any worker with minimum initial load, then the second to any worker with minimum load after the first assignment. Return both indices and the resulting loads."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "Increment each chosen worker exactly once per assignment and leave other loads unchanged; the two jobs may go to the same worker."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "Ties are unrestricted at both selections. There is no preference for the first, last or middle worker."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

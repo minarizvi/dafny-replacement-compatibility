@@ -1,0 +1,466 @@
+{
+  "name": "Replacement-compatibility benchmark for LLM-written Dafny helper contracts",
+  "version": "1.0.0",
+  "paper": "Aamina Rizvi, Proof Success Is Not Replacement Compatibility: Evaluating LLM-Written Dafny Helper Contracts (December 2026)",
+  "suites": {
+    "harder": 13,
+    "standard": 12
+  },
+  "withheld": {
+    "standard": [
+      "F01-maximum",
+      "F04-longest_shared",
+      "F05-ascending",
+      "F07-mergesort",
+      "F06-quicksort"
+    ],
+    "reason": "F01, F04, F05 and F07 are adapted from code without a published licence; F06 appears to derive from textbook code whose licence has not been checked."
+  },
+  "task_count": 25,
+  "tasks": [
+    {
+      "id": "H01",
+      "family_id": "H01",
+      "world_id": "w1",
+      "capsule": "H01-full",
+      "entry": "HasAlert",
+      "program_sha256": "3a9d9f5b2ca4e6306514c8e368f54ac2a5fd036ec02ab3dec37c4d9f2deed88e",
+      "specification_sha256": "52b85819876824e7dd03a6c7dfe9a14c08c70bae781903ec4b373f5a0f1533e3",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H02",
+      "family_id": "H02",
+      "world_id": "w1",
+      "capsule": "H02-full",
+      "entry": "MinuteOfDay",
+      "program_sha256": "2a3bc1641024cf1c75ffde87ee83fb545ca70a59d8023c33e5d5b7a8b6eaa30e",
+      "specification_sha256": "b855278114a912357189a5f9df8022a5d3b30f4a975b180690d04ee3b27d9f92",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H03",
+      "family_id": "H03",
+      "world_id": "w1",
+      "capsule": "H03-full",
+      "entry": "Compare",
+      "program_sha256": "eca9e62720d4841dfbb2d58c9278e21808d932a845d9965b731200c67c656cd9",
+      "specification_sha256": "12dcea5df39f0c58e5d68222a40018901bf745ca7289f334f97387a71bba3301",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H04",
+      "family_id": "H04",
+      "world_id": "w1",
+      "capsule": "H04-full",
+      "entry": "Positives",
+      "program_sha256": "c9e35c7535d7bb7c9c0b0d033ae389c7079c55eb8ed832ea4fa49df9ea768878",
+      "specification_sha256": "d92067f8ee2eafcb320195c68e89e6dd87ca14fa7868d1c19be6cfbf1d804939",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H05",
+      "family_id": "H05",
+      "world_id": "w1",
+      "capsule": "H05-full",
+      "entry": "CountOf",
+      "program_sha256": "957fa4658de86bee51d5c45a11c7309afe12ade892c808ba507f648728959549",
+      "specification_sha256": "6933f691ff5ef23419721520e3b835b0490bd6b82cbf7e87ea07d0aed74e78e7",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H06",
+      "family_id": "H06",
+      "world_id": "w1",
+      "capsule": "H06-full",
+      "entry": "Separate",
+      "program_sha256": "aa8268f6e16111d07f5a861c30250ce7ce579b149624df55c01c081292631016",
+      "specification_sha256": "befdb6ab66b64efab5809554ee7b16a2fbfaa43c3aeb9ae0030661d22e8c02f1",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H07",
+      "family_id": "H07",
+      "world_id": "w1",
+      "capsule": "H07-full",
+      "entry": "Bill",
+      "program_sha256": "e5bf5f76cdaddd958be5bf7ca0d6f04d53de139613c11ed73c7b22cd956847f7",
+      "specification_sha256": "d342f7d30d0c8f7d6fe7d6adcc960c6899c81aefa3f2cee2edc328995e05a65e",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H08",
+      "family_id": "H08",
+      "world_id": "w1",
+      "capsule": "H08-full",
+      "entry": "Locate",
+      "program_sha256": "76c37d2110faa63e49bebc3d254d3a6e501e77d41b9ecfeb5091090680576af9",
+      "specification_sha256": "1b2d1c4b5497c8af1d31b440f26ad6f1be2a72a107d6bc6bdc396c8115763c39",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H10",
+      "family_id": "H10",
+      "world_id": "w1",
+      "capsule": "H10-full",
+      "entry": "Insert",
+      "program_sha256": "ef76f2b8144fbeeb7776beedffd581a4a34ef199b40dff1c13b5dfde78bb5622",
+      "specification_sha256": "2352cd972c6857ac671fa45f4c7e733e3ecc391082f6506aae81daf6c4077b87",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H11",
+      "family_id": "H11",
+      "world_id": "w1",
+      "capsule": "H11-full",
+      "entry": "Bucket",
+      "program_sha256": "69d391f7860171abb707e5ea089e2937b4b9e84b1c3edf58bbf8b5d4b0eae0ac",
+      "specification_sha256": "4e6dc73e08d2adafa21cfa63526ac44ed2aca7dea091442923ac39c77fc99d77",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H12",
+      "family_id": "H12",
+      "world_id": "w1",
+      "capsule": "H12-full",
+      "entry": "Remaining",
+      "program_sha256": "668381a112e8ccb88ba702850836ea0b9e9c1bc914492649905a72713aeb9201",
+      "specification_sha256": "308a416ce06d61e37a995580a2f46a955f2d28ffc9d24fc65103a41a19e6490d",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H13",
+      "family_id": "H13",
+      "world_id": "w1",
+      "capsule": "H13-full",
+      "entry": "Leader",
+      "program_sha256": "e22e5d38937e1e12809b3b5e35736cbcf13f6d9b0cf45c532992ea09005f81a1",
+      "specification_sha256": "95236a35c3346800b86fa5549956b52e9511e4bedb0014b9d88695b337179d43",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 3,
+      "suite": "harder"
+    },
+    {
+      "id": "H14",
+      "family_id": "H14",
+      "world_id": "w1",
+      "capsule": "H14-full",
+      "entry": "Visitors",
+      "program_sha256": "61d6918a536ca4fd7884ef96f48065651ae94cce7bb7762a7c4d39169f09ffd5",
+      "specification_sha256": "bc45e45972301880acf6f611b4e60b54f7d5b6ae6e45c198f18dc450564fb94a",
+      "reference_expected_to_satisfy": true,
+      "executable_method_count": 2,
+      "suite": "harder"
+    },
+    {
+      "call_edges": [
+        [
+          "isAnagram",
+          "toMultiset"
+        ],
+        [
+          "isAnagram",
+          "msetEqual"
+        ]
+      ],
+      "capsule": "F03-w1-full",
+      "entry": "isAnagram",
+      "executable_method_count": 3,
+      "family_id": "F03",
+      "id": "F03-anagram",
+      "program_sha256": "8d1339c63ef3ebd9b99e265cea0eedd2a07612b83716fb72bd2c7617a53a8450",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "0ccc43e51f179769e3ae588149a447b3c5ce04b9b41938acba367bcf05f4feb3",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "Unique",
+          "Choose"
+        ],
+        [
+          "Unique",
+          "RemoveValue"
+        ],
+        [
+          "Unique",
+          "Unique"
+        ],
+        [
+          "CombineUnique",
+          "Unique"
+        ]
+      ],
+      "capsule": "F08-w1-full",
+      "entry": "CombineUnique",
+      "executable_method_count": 4,
+      "family_id": "F08",
+      "id": "F08-batch_ids",
+      "program_sha256": "fb675b502900862701fcb1b0d83f1483282265d19d55afcd4d25dd102d61e861",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "1cdbef8792a48efbe47dcc24e6c6d6f1c749699d886371d8e2dd99d58076e4b1",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "SumBatches",
+          "NextEnd"
+        ],
+        [
+          "SumBatches",
+          "SumChunk"
+        ]
+      ],
+      "capsule": "F09-w1-full",
+      "entry": "SumBatches",
+      "executable_method_count": 3,
+      "family_id": "F09",
+      "id": "F09-chunked_sum",
+      "program_sha256": "1dd334ff86fde279b040f1fc6bac585bd7def5594eed038dca13894622e22be5",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "0ec7158db113bc036f431bffa9f087765599184a7e2770395fe84a0b517be5aa",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "ApplyRange",
+          "SplitPoint"
+        ],
+        [
+          "ApplyRange",
+          "AddSegment"
+        ]
+      ],
+      "capsule": "F10-w1-full",
+      "entry": "ApplyRange",
+      "executable_method_count": 3,
+      "family_id": "F10",
+      "id": "F10-range_update",
+      "program_sha256": "e57c8e57e51c54b64bf27484363df5108ae93576589e15fe2be5dc53552ab13c",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "58b3349a578c62c034ea6981bd9c908977e869bee0c24cd66e53ed3643b15d77",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "LowerBound",
+          "SelectProbe"
+        ],
+        [
+          "SortedWindow",
+          "LowerBound"
+        ]
+      ],
+      "capsule": "F11-w1-full",
+      "entry": "SortedWindow",
+      "executable_method_count": 3,
+      "family_id": "F11",
+      "id": "F11-sorted_window",
+      "program_sha256": "0a4daebc9e9daa9be5abd2de5e0a8dac480f7c8c357865aec010f78f8a807107",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "cc63a247560f8b6856c3f5dc361438903ec49c3c57cfa2dfa3458cae0fbbd9b8",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "NormalizeOffset",
+          "Decompose"
+        ],
+        [
+          "NormalizeOffset",
+          "Canonicalize"
+        ]
+      ],
+      "capsule": "F12-w1-full",
+      "entry": "NormalizeOffset",
+      "executable_method_count": 3,
+      "family_id": "F12",
+      "id": "F12-time_normalization",
+      "program_sha256": "7227cd26702dcdfc9313cef382bb5169d91924a0f51a28c7ef554dd074ab8ee3",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "7bb52dd22f57c6836aeba1757d60be9b5afd1f5e0ca5c92855f2441a4f889124",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "Classify",
+          "Classify"
+        ],
+        [
+          "PartitionBatches",
+          "Classify"
+        ],
+        [
+          "PartitionBatches",
+          "Join"
+        ]
+      ],
+      "capsule": "F13-w1-full",
+      "entry": "PartitionBatches",
+      "executable_method_count": 3,
+      "family_id": "F13",
+      "id": "F13-threshold_partition",
+      "program_sha256": "71c44c36d778189d10f26fac43b1801907531c1dcb87b4d3bacedda98648c3c0",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "76ac1e2bbe95976f0c622d88298d6c2a5d3d5b420d7b46d260dce6101fe64f50",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "SelectLeast",
+          "MinimumLoad"
+        ],
+        [
+          "AssignTwo",
+          "SelectLeast"
+        ],
+        [
+          "AssignTwo",
+          "IncrementLoad"
+        ]
+      ],
+      "capsule": "F14-w1-full",
+      "entry": "AssignTwo",
+      "executable_method_count": 4,
+      "family_id": "F14",
+      "id": "F14-load_balancing",
+      "program_sha256": "cfb0fd8dfde4dab0669875387e9cf9e94ca9ae895a513017495a7b15700a8a62",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "a86d51f58b80bc4efbebbc6a08ff20239583fe20ca25b296aa5ff053b57ec566",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "TrimCache",
+          "ChooseVictim"
+        ],
+        [
+          "TrimCache",
+          "RemoveVictim"
+        ]
+      ],
+      "capsule": "F15-w1-full",
+      "entry": "TrimCache",
+      "executable_method_count": 3,
+      "family_id": "F15",
+      "id": "F15-cache_eviction",
+      "program_sha256": "ec672aa3c66f8fa9b82b78a5c409f811f2140e93f8e678ca38296e2a21fd100d",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "52e2bc347d2502c75a24ebdf4b684b3973b3b6a6b8f1ef9cf4cd6401b7ae81ac",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "ValidateBatch",
+          "InvalidPositions"
+        ],
+        [
+          "ValidateBatch",
+          "PickDiagnostic"
+        ]
+      ],
+      "capsule": "F16-w1-full",
+      "entry": "ValidateBatch",
+      "executable_method_count": 3,
+      "family_id": "F16",
+      "id": "F16-validation_diagnostics",
+      "program_sha256": "bf6c9c695a0193afb74b5120047789d5847839cbd16b05fdd28e967da96750b9",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "63fdf5b7b5a67642309ea521ab96c480221c775ee2d45ca006b7bc08287dbab8",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "Reachable",
+          "SelectVertex"
+        ],
+        [
+          "Reachable",
+          "Outgoing"
+        ],
+        [
+          "Reachable",
+          "ExtendFrontier"
+        ]
+      ],
+      "capsule": "F17-w1-full",
+      "entry": "Reachable",
+      "executable_method_count": 4,
+      "family_id": "F17",
+      "id": "F17-graph_reachability",
+      "program_sha256": "39bd1507d6a7f61932afeca0774208299fb77980f47b447767bbddd338d23254",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "112e7ef19bb1a8753c468a300bf966916aed67c6b0aca08d69407eaacd984e23",
+      "world_id": "w1",
+      "suite": "standard"
+    },
+    {
+      "call_edges": [
+        [
+          "Histogram",
+          "Tally"
+        ],
+        [
+          "Histogram",
+          "MergeTallies"
+        ],
+        [
+          "Histogram",
+          "PruneZeros"
+        ]
+      ],
+      "capsule": "F18-w1-full",
+      "entry": "Histogram",
+      "executable_method_count": 4,
+      "family_id": "F18",
+      "id": "F18-sparse_histogram",
+      "program_sha256": "b9d69700ed2e22c83e437d20ee794750e8eb55c661a68f2617cdd6bef8d51a30",
+      "reference_expected_to_satisfy": true,
+      "specification_sha256": "d7526a27282e8f12e28e6c67a96e71cf243f2e59048761521ea120b4cbc2148d",
+      "world_id": "w1",
+      "suite": "standard"
+    }
+  ]
+}

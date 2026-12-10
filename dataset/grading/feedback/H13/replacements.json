@@ -1,0 +1,18 @@
+[
+ {
+  "id": "last",
+  "helper": "Start",
+  "body": "i := if |xs| > 0 then |xs| - 1 else 0;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "ties_new",
+  "helper": "Better",
+  "body": "if xs[j] >= xs[i] {\n  k := j;\n} else {\n  k := i;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

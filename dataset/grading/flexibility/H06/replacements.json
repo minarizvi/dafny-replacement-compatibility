@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e1_rotate",
+  "helper": "Join",
+  "body": "var w := x + y;\nassert multiset(w) == multiset(x) + multiset(y);\nif |w| > 0 {\n  assert w == [w[0]] + w[1..];\n  assert multiset(w) == multiset([w[0]]) + multiset(w[1..]);\n  z := w[1..] + [w[0]];\n  assert multiset(z) == multiset(w[1..]) + multiset([w[0]]);\n} else {\n  z := w;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ },
+ {
+  "id": "low_into_eq",
+  "helper": "Split3",
+  "body": "if |xs| == 0 {\n  lo, eq, hi := [], [], [];\n} else {\n  var l, e, h := Split3(xs[1..], p);\n  assert xs == [xs[0]] + xs[1..];\n  if xs[0] <= p {\n    lo, eq, hi := l, [xs[0]] + e, h;\n  } else {\n    lo, eq, hi := l, e, [xs[0]] + h;\n  }\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

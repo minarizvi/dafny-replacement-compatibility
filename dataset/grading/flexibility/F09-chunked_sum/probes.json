@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F09-chunked_sum-P01",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 0 && size == 1",
+    "body": "stop := 1;",
+    "caller": "var s := IB_Boundary(0,1);",
+    "rationale": "singleton",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F09-chunked_sum-P02",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 0 && size == 4",
+    "body": "stop := 1;",
+    "caller": "var s := IB_Boundary(0,4);",
+    "rationale": "single entry",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F09-chunked_sum-P03",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 0 && size == 4",
+    "body": "stop := 4;",
+    "caller": "var s := IB_Boundary(0,4);",
+    "rationale": "entire remainder",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F09-chunked_sum-P04",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 2 && size == 5",
+    "body": "stop := 3;",
+    "caller": "var s := IB_Boundary(2,5);",
+    "rationale": "internal boundary",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F09-chunked_sum-P05",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 2 && size == 5",
+    "body": "stop := 5;",
+    "caller": "var s := IB_Boundary(2,5);",
+    "rationale": "last boundary",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F09-chunked_sum-P06",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 0 && size == 4",
+    "body": "stop := 0;",
+    "caller": "var s := IB_Boundary(0,4);",
+    "rationale": "no progress",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F09-chunked_sum-P07",
+    "helper": "NextEnd",
+    "input_constraint": "pos == 0 && size == 4",
+    "body": "stop := 5;",
+    "caller": "var s := IB_Boundary(0,4);",
+    "rationale": "past end",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

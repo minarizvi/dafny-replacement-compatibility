@@ -1,0 +1,903 @@
+{
+ "description": "Replacement panels used for full pass. original and expanded are the panels of the paper's harder-suite model table (baseline condition); e1 and e1_expanded are the held-out panels of the feedback experiments (E1, E1b). For the standard suite, original and expanded are the same held-out panel.",
+ "tasks": {
+  "H01": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "swap"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_one"
+    },
+    {
+     "file": "feedback",
+     "id": "same_batch"
+    },
+    {
+     "file": "feedback",
+     "id": "latest_only"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "swap"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_one"
+    },
+    {
+     "file": "feedback",
+     "id": "same_batch"
+    },
+    {
+     "file": "feedback",
+     "id": "latest_only"
+    },
+    {
+     "file": "expanded",
+     "id": "keep_max"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "swap"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_one"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "swap"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_one"
+    },
+    {
+     "file": "expanded",
+     "id": "keep_max"
+    }
+   ]
+  },
+  "H02": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "all_minutes"
+    },
+    {
+     "file": "flexibility",
+     "id": "fold"
+    },
+    {
+     "file": "feedback",
+     "id": "truncating"
+    },
+    {
+     "file": "feedback",
+     "id": "carry"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "all_minutes"
+    },
+    {
+     "file": "flexibility",
+     "id": "fold"
+    },
+    {
+     "file": "feedback",
+     "id": "truncating"
+    },
+    {
+     "file": "feedback",
+     "id": "carry"
+    },
+    {
+     "file": "flexibility",
+     "id": "day_clock_split"
+    },
+    {
+     "file": "flexibility",
+     "id": "day_clock_shift"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "all_minutes"
+    },
+    {
+     "file": "flexibility",
+     "id": "day_clock_split"
+    },
+    {
+     "file": "flexibility",
+     "id": "fold"
+    },
+    {
+     "file": "flexibility",
+     "id": "day_clock_shift"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "all_minutes"
+    },
+    {
+     "file": "flexibility",
+     "id": "day_clock_split"
+    },
+    {
+     "file": "flexibility",
+     "id": "fold"
+    },
+    {
+     "file": "flexibility",
+     "id": "day_clock_shift"
+    }
+   ]
+  },
+  "H03": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "saturating"
+    },
+    {
+     "file": "flexibility",
+     "id": "wide"
+    },
+    {
+     "file": "feedback",
+     "id": "unit"
+    },
+    {
+     "file": "feedback",
+     "id": "sign"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "saturating"
+    },
+    {
+     "file": "flexibility",
+     "id": "wide"
+    },
+    {
+     "file": "feedback",
+     "id": "unit"
+    },
+    {
+     "file": "feedback",
+     "id": "sign"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "saturating"
+    },
+    {
+     "file": "flexibility",
+     "id": "wide"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "saturating"
+    },
+    {
+     "file": "flexibility",
+     "id": "wide"
+    }
+   ]
+  },
+  "H04": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "to_end"
+    },
+    {
+     "file": "feedback",
+     "id": "single"
+    },
+    {
+     "file": "feedback",
+     "id": "reverse"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "to_end"
+    },
+    {
+     "file": "feedback",
+     "id": "single"
+    },
+    {
+     "file": "feedback",
+     "id": "reverse"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "to_end"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_alternate_ends"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "to_end"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_alternate_ends"
+    }
+   ]
+  },
+  "H05": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "prune_zeros"
+    },
+    {
+     "file": "feedback",
+     "id": "preseed"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "prune_zeros"
+    },
+    {
+     "file": "feedback",
+     "id": "preseed"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_zero_entry"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_seed_minus_one"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_zero_entry"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_seed_minus_one"
+    }
+   ]
+  },
+  "H06": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "low_into_eq"
+    },
+    {
+     "file": "feedback",
+     "id": "swap"
+    },
+    {
+     "file": "feedback",
+     "id": "ties_low"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "low_into_eq"
+    },
+    {
+     "file": "feedback",
+     "id": "swap"
+    },
+    {
+     "file": "feedback",
+     "id": "ties_low"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_rotate"
+    },
+    {
+     "file": "flexibility",
+     "id": "low_into_eq"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_rotate"
+    },
+    {
+     "file": "flexibility",
+     "id": "low_into_eq"
+    }
+   ]
+  },
+  "H07": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "all_first"
+    },
+    {
+     "file": "flexibility",
+     "id": "two_to_one"
+    },
+    {
+     "file": "feedback",
+     "id": "round_up"
+    },
+    {
+     "file": "feedback",
+     "id": "lump"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "all_first"
+    },
+    {
+     "file": "flexibility",
+     "id": "two_to_one"
+    },
+    {
+     "file": "feedback",
+     "id": "round_up"
+    },
+    {
+     "file": "feedback",
+     "id": "lump"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "all_first"
+    },
+    {
+     "file": "flexibility",
+     "id": "two_to_one"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "all_first"
+    },
+    {
+     "file": "flexibility",
+     "id": "two_to_one"
+    }
+   ]
+  },
+  "H08": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "latest"
+    },
+    {
+     "file": "feedback",
+     "id": "zero_default"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "latest"
+    },
+    {
+     "file": "feedback",
+     "id": "zero_default"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_from_end"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_size_sentinel"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_from_end"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_size_sentinel"
+    }
+   ]
+  },
+  "H10": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "after_ties"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "after_ties"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_from_end"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_from_end"
+    }
+   ]
+  },
+  "H11": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "ties_low"
+    },
+    {
+     "file": "feedback",
+     "id": "prepend"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "ties_low"
+    },
+    {
+     "file": "feedback",
+     "id": "prepend"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_ties_by_parity"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_middle"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_ties_by_parity"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_middle"
+    }
+   ]
+  },
+  "H12": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "swap"
+    },
+    {
+     "file": "feedback",
+     "id": "prune_zero"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "swap"
+    },
+    {
+     "file": "feedback",
+     "id": "prune_zero"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_rotate"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_zero_entry"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_rotate"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_zero_entry"
+    }
+   ]
+  },
+  "H13": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "last"
+    },
+    {
+     "file": "feedback",
+     "id": "ties_new"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "last"
+    },
+    {
+     "file": "feedback",
+     "id": "ties_new"
+    },
+    {
+     "file": "expanded",
+     "id": "global_best"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_middle"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_ties_lower_index"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_middle"
+    },
+    {
+     "file": "flexibility",
+     "id": "e1_ties_lower_index"
+    },
+    {
+     "file": "expanded",
+     "id": "global_best"
+    }
+   ]
+  },
+  "H14": {
+   "original": [
+    {
+     "file": "feedback",
+     "id": "front"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "feedback",
+     "id": "front"
+    }
+   ],
+   "e1": [
+    {
+     "file": "flexibility",
+     "id": "e1_always_append"
+    }
+   ],
+   "e1_expanded": [
+    {
+     "file": "flexibility",
+     "id": "e1_always_append"
+    }
+   ]
+  },
+  "F03-anagram": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "direct_multiset"
+    },
+    {
+     "file": "flexibility",
+     "id": "direct_equality"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "direct_multiset"
+    },
+    {
+     "file": "flexibility",
+     "id": "direct_equality"
+    }
+   ]
+  },
+  "F08-batch_ids": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "choose_last"
+    },
+    {
+     "file": "flexibility",
+     "id": "choose_minimum"
+    },
+    {
+     "file": "flexibility",
+     "id": "reverse_remainder"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "choose_last"
+    },
+    {
+     "file": "flexibility",
+     "id": "choose_minimum"
+    },
+    {
+     "file": "flexibility",
+     "id": "reverse_remainder"
+    }
+   ]
+  },
+  "F09-chunked_sum": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "single_entry"
+    },
+    {
+     "file": "flexibility",
+     "id": "remaining_batch"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "single_entry"
+    },
+    {
+     "file": "flexibility",
+     "id": "remaining_batch"
+    }
+   ]
+  },
+  "F10-range_update": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "left_endpoint"
+    },
+    {
+     "file": "flexibility",
+     "id": "right_endpoint"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "left_endpoint"
+    },
+    {
+     "file": "flexibility",
+     "id": "right_endpoint"
+    }
+   ]
+  },
+  "F11-sorted_window": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "leftmost_probe"
+    },
+    {
+     "file": "flexibility",
+     "id": "rightmost_probe"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "leftmost_probe"
+    },
+    {
+     "file": "flexibility",
+     "id": "rightmost_probe"
+    }
+   ]
+  },
+  "F12-time_normalization": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "all_in_slot"
+    },
+    {
+     "file": "flexibility",
+     "id": "negative_intermediate"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "all_in_slot"
+    },
+    {
+     "file": "flexibility",
+     "id": "negative_intermediate"
+    }
+   ]
+  },
+  "F13-threshold_partition": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "other_batch_first"
+    },
+    {
+     "file": "flexibility",
+     "id": "reverse_each_batch"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "other_batch_first"
+    },
+    {
+     "file": "flexibility",
+     "id": "reverse_each_batch"
+    }
+   ]
+  },
+  "F14-load_balancing": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "last_minimum"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "last_minimum"
+    }
+   ]
+  },
+  "F15-cache_eviction": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "largest_key"
+    },
+    {
+     "file": "flexibility",
+     "id": "smallest_magnitude"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "largest_key"
+    },
+    {
+     "file": "flexibility",
+     "id": "smallest_magnitude"
+    }
+   ]
+  },
+  "F16-validation_diagnostics": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "last_error"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_error"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "last_error"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_error"
+    }
+   ]
+  },
+  "F17-graph_reachability": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "largest_frontier_vertex"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_frontier_vertex"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "largest_frontier_vertex"
+    },
+    {
+     "file": "flexibility",
+     "id": "any_frontier_vertex"
+    }
+   ]
+  },
+  "F18-sparse_histogram": {
+   "original": [
+    {
+     "file": "flexibility",
+     "id": "explicit_zero_key"
+    },
+    {
+     "file": "flexibility",
+     "id": "negative_zero_key"
+    }
+   ],
+   "expanded": [
+    {
+     "file": "flexibility",
+     "id": "explicit_zero_key"
+    },
+    {
+     "file": "flexibility",
+     "id": "negative_zero_key"
+    }
+   ]
+  }
+ }
+}

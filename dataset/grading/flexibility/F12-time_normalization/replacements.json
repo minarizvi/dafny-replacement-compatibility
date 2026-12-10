@@ -1,0 +1,16 @@
+[
+  {
+    "id": "all_in_slot",
+    "helper": "Decompose",
+    "body": "cycle,slot := 0,offset;",
+    "rationale": "Target-compatible alternative: all_in_slot",
+    "strict_expected": false
+  },
+  {
+    "id": "negative_intermediate",
+    "helper": "Decompose",
+    "body": "cycle := offset/period+1; slot := offset%period-period;",
+    "rationale": "Target-compatible alternative: negative_intermediate",
+    "strict_expected": false
+  }
+]

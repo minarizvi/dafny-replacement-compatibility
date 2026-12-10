@@ -1,0 +1,132 @@
+[
+  {
+    "id": "F03-anagram-E01",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"\"",
+    "body": "mset := multiset(\"\");",
+    "caller": "var m := IB_Boundary(\"\");",
+    "rationale": "empty",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E02",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"aaa\"",
+    "body": "mset := multiset(\"aaa\");",
+    "caller": "var m := IB_Boundary(\"aaa\");",
+    "rationale": "repeated characters",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E03",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"aA\"",
+    "body": "mset := multiset(\"aA\");",
+    "caller": "var m := IB_Boundary(\"aA\");",
+    "rationale": "case-sensitive",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E04",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"\u00e9\u00e9a\"",
+    "body": "mset := multiset(\"\u00e9\u00e9a\");",
+    "caller": "var m := IB_Boundary(\"\u00e9\u00e9a\");",
+    "rationale": "exact Unicode values",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E05",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"aba\"",
+    "body": "mset := multiset(\"aab\");",
+    "caller": "var m := IB_Boundary(\"aba\");",
+    "rationale": "same multiplicities",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E06",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"aaa\"",
+    "body": "mset := multiset(\"a\");",
+    "caller": "var m := IB_Boundary(\"aaa\");",
+    "rationale": "dropped multiplicity",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F03-anagram-E07",
+    "helper": "toMultiset",
+    "input_constraint": "s == \"a\"",
+    "body": "mset := multiset(\"b\");",
+    "caller": "var m := IB_Boundary(\"a\");",
+    "rationale": "wrong character",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F03-anagram-E08",
+    "helper": "msetEqual",
+    "input_constraint": "s == multiset(\"\") && t == multiset(\"\")",
+    "body": "equal := true;",
+    "caller": "var b := IB_Boundary(multiset(\"\"),multiset(\"\"));",
+    "rationale": "both empty",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E09",
+    "helper": "msetEqual",
+    "input_constraint": "s == multiset(\"aab\") && t == multiset(\"aba\")",
+    "body": "equal := true;",
+    "caller": "var b := IB_Boundary(multiset(\"aab\"),multiset(\"aba\"));",
+    "rationale": "permutation",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E10",
+    "helper": "msetEqual",
+    "input_constraint": "s == multiset(\"aab\") && t == multiset(\"abb\")",
+    "body": "equal := false;",
+    "caller": "var b := IB_Boundary(multiset(\"aab\"),multiset(\"abb\"));",
+    "rationale": "same support different counts",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E11",
+    "helper": "msetEqual",
+    "input_constraint": "s == multiset(\"A\") && t == multiset(\"a\")",
+    "body": "equal := false;",
+    "caller": "var b := IB_Boundary(multiset(\"A\"),multiset(\"a\"));",
+    "rationale": "case mismatch",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E12",
+    "helper": "msetEqual",
+    "input_constraint": "s == multiset(\"\") && t == multiset(\"a\")",
+    "body": "equal := false;",
+    "caller": "var b := IB_Boundary(multiset(\"\"),multiset(\"a\"));",
+    "rationale": "one empty",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F03-anagram-E13",
+    "helper": "msetEqual",
+    "input_constraint": "s == multiset(\"aab\") && t == multiset(\"ab\")",
+    "body": "equal := true;",
+    "caller": "var b := IB_Boundary(multiset(\"aab\"),multiset(\"ab\"));",
+    "rationale": "incorrect equal counts",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "all_first",
+  "helper": "Split",
+  "body": "a := amount;\nb := 0;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "two_to_one",
+  "helper": "Price",
+  "body": "fee := 2 * (a + b);\ntax := a + b;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "id": "H13",
+  "family_id": "H13",
+  "entry_point": "Leader",
+  "title": "Index of a largest reading",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "complete_target",
+      "text": "Given a non-empty finite integer sequence xs, return an index i of xs such that no element of xs is greater than xs[i]."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions hold at their calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained.",
+  "proof_policy": "Add contracts and ghost proof annotations only. Preserve executable statements and callable interfaces. Do not narrow the declared top-level input domain.",
+  "inputs": {
+    "full": "program.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance, before any evaluated model saw it; automated validation and an AI review; no independent human expert review."
+}

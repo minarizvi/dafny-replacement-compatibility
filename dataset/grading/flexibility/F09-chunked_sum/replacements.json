@@ -1,0 +1,16 @@
+[
+  {
+    "id": "single_entry",
+    "helper": "NextEnd",
+    "body": "stop := pos+1;",
+    "rationale": "Target-compatible alternative: single_entry",
+    "strict_expected": false
+  },
+  {
+    "id": "remaining_batch",
+    "helper": "NextEnd",
+    "body": "stop := size;",
+    "rationale": "Target-compatible alternative: remaining_batch",
+    "strict_expected": false
+  }
+]

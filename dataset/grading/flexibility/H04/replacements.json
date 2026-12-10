@@ -1,0 +1,18 @@
+[
+ {
+  "id": "to_end",
+  "helper": "NextStop",
+  "body": "stop := n;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "e1_alternate_ends",
+  "helper": "KeepPositive",
+  "body": "part := [];\nvar i := start;\nwhile i < stop\n  invariant start <= i <= stop\n  invariant forall v :: multiset(part)[v] == (if v > 0 then multiset(xs[start..i])[v] else 0)\n{\n  assert xs[start..i+1] == xs[start..i] + [xs[i]];\n  if xs[i] > 0 {\n    if |part| % 2 == 0 {\n      part := part + [xs[i]];\n    } else {\n      part := [xs[i]] + part;\n    }\n  }\n  i := i + 1;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "E1 held-out replacement (experiments/v27-feedback/new_replacements.json)."
+ }
+]

@@ -1,0 +1,42 @@
+{
+  "id": "F13-threshold_partition",
+  "family_id": "F13",
+  "entry_point": "PartitionBatches",
+  "title": "Partition two reading batches around a threshold",
+  "owner_need": "Partition two reading batches around a threshold",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "Two finite integer sequences, including empty, and any integer threshold cut."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Return two sequences whose combined multiplicities equal those of the two inputs combined."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "Every value in below is strictly below cut; every value in above is at least cut."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "The order within either output is unconstrained; equal values still retain their original total multiplicity."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

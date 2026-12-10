@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F18-sparse_histogram-P01",
+    "helper": "Tally",
+    "input_constraint": "values == []",
+    "body": "counts := map[];",
+    "caller": "var x := IB_Boundary([]);",
+    "rationale": "empty canonical tally",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F18-sparse_histogram-P02",
+    "helper": "Tally",
+    "input_constraint": "values == []",
+    "body": "counts := map[0 := 0];",
+    "caller": "var x := IB_Boundary([]);",
+    "rationale": "empty tally with explicit zero",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F18-sparse_histogram-P03",
+    "helper": "Tally",
+    "input_constraint": "values == [2]",
+    "body": "counts := map[2 := 1, 0 := 0];",
+    "caller": "var x := IB_Boundary([2]);",
+    "rationale": "unused zero key",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F18-sparse_histogram-P04",
+    "helper": "Tally",
+    "input_constraint": "values == [2,2]",
+    "body": "counts := map[2 := 2, -7 := 0];",
+    "caller": "var x := IB_Boundary([2,2]);",
+    "rationale": "duplicates and negative zero key",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F18-sparse_histogram-P05",
+    "helper": "Tally",
+    "input_constraint": "values == [-1,0]",
+    "body": "counts := map[-1 := 1, 0 := 1, 42 := 0];",
+    "caller": "var x := IB_Boundary([-1,0]);",
+    "rationale": "signed identifiers and padding",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F18-sparse_histogram-P06",
+    "helper": "Tally",
+    "input_constraint": "values == [2,2]",
+    "body": "counts := map[2 := 1];",
+    "caller": "var x := IB_Boundary([2,2]);",
+    "rationale": "lost duplicate count",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F18-sparse_histogram-P07",
+    "helper": "Tally",
+    "input_constraint": "values == [2]",
+    "body": "counts := map[2 := 1, 0 := 1];",
+    "caller": "var x := IB_Boundary([2]);",
+    "rationale": "invented positive count",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

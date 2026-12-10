@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ties_low",
+  "helper": "GoesLow",
+  "body": "b := x <= t;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "prepend",
+  "helper": "Push",
+  "body": "s2 := [x] + s;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

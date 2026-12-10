@@ -1,0 +1,42 @@
+{
+  "id": "F16-validation_diagnostics",
+  "family_id": "F16",
+  "entry_point": "ValidateBatch",
+  "title": "Validate two batches and report any invalid position",
+  "owner_need": "Validate two batches and report any invalid position",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "Two finite integer sequences and a nonnegative inclusive upper limit; validation applies to their concatenation."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Return valid exactly when every value lies between zero and limit inclusive."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "For valid input return position -1. Otherwise return any index of a value outside the allowed range."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "The invalid position need not be the first one. Empty batches, both endpoint values and multiple simultaneous errors are included."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

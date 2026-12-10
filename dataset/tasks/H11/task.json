@@ -1,0 +1,25 @@
+{
+  "id": "H11",
+  "family_id": "H11",
+  "entry_point": "Bucket",
+  "title": "Readings split at a threshold",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "complete_target",
+      "text": "Given a finite integer sequence xs and an integer t, return low and high such that together they contain exactly the elements of xs with the same multiplicities, every element of low is at most t, and every element of high is at least t."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions hold at their calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained.",
+  "proof_policy": "Add contracts and ghost proof annotations only. Preserve executable statements and callable interfaces. Do not narrow the declared top-level input domain.",
+  "inputs": {
+    "full": "program.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance, before any evaluated model saw it; automated validation and an AI review; no independent human expert review."
+}

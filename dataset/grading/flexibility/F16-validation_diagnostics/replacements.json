@@ -1,0 +1,16 @@
+[
+  {
+    "id": "last_error",
+    "helper": "PickDiagnostic",
+    "body": "var choices := bad;\nposition :| position in choices;\nvar remaining := choices;\nwhile remaining != {}\n invariant remaining <= choices\n invariant position in choices\n decreases |remaining|\n{\n var item :| item in remaining;\n remaining := remaining-{item};\n if position < item { position := item; }\n}",
+    "rationale": "Target-compatible alternative: last_error",
+    "strict_expected": false
+  },
+  {
+    "id": "any_error",
+    "helper": "PickDiagnostic",
+    "body": "position :| position in bad;",
+    "rationale": "Target-compatible alternative: any_error",
+    "strict_expected": false
+  }
+]

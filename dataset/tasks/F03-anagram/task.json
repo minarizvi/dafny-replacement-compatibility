@@ -1,0 +1,34 @@
+{
+  "id": "F03-anagram",
+  "family_id": "F03",
+  "entry_point": "isAnagram",
+  "title": "Exact character-count equality",
+  "owner_need": "A text tool checks whether one string is a rearrangement of another.",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "Two finite strings, using exact character values, without case folding or Unicode normalization."
+    },
+    {
+      "id": "R1",
+      "topic": "character_counts",
+      "text": "Return true exactly when the strings have the same character multiplicities."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "All supplied executable methods terminate on their permitted inputs; every helper precondition must hold at its call sites."
+    }
+  ],
+  "scope_policy": "These are the complete target requirements. No hidden owner preferences exist. Any additional property absent from these requirements is unconstrained, subject to their logical consequences, the input domain and Dafny semantics. Unconstrained does not mean every proposed output is permitted. No requirement may be added during clarification.",
+  "program": "program.dfy",
+  "question_protocol": "Free text; answers may quote or explain the fixed requirements or state that an additional property is unconstrained. The evaluator never invents a new requirement.",
+  "proof_policy": "Executable code and callable interfaces are fixed. Add contracts and proof annotations; verify every supplied method and the target on the full declared domain. Helper contracts should permit behavior unnecessary to restrict for the target.",
+  "review_status": "Adapted from existing code; realism reviewed with AI assistance; no independent human expert review.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy"
+}

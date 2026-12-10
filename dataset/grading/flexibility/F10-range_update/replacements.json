@@ -1,0 +1,16 @@
+[
+  {
+    "id": "left_endpoint",
+    "helper": "SplitPoint",
+    "body": "mid := lo;",
+    "rationale": "Target-compatible alternative: left_endpoint",
+    "strict_expected": false
+  },
+  {
+    "id": "right_endpoint",
+    "helper": "SplitPoint",
+    "body": "mid := hi;",
+    "rationale": "Target-compatible alternative: right_endpoint",
+    "strict_expected": false
+  }
+]

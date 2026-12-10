@@ -1,0 +1,18 @@
+[
+ {
+  "id": "latest",
+  "helper": "Index",
+  "body": "pos := map[];\nvar i := 0;\nwhile i < |xs|\n  invariant 0 <= i <= |xs|\n  invariant forall x :: x in pos <==> x in xs[..i]\n  invariant forall x :: x in pos ==> 0 <= pos[x] < i && xs[pos[x]] == x\n{\n  assert xs[..i+1] == xs[..i] + [xs[i]];\n  pos := pos[xs[i] := i];\n  i := i + 1;\n}\nassert xs[..|xs|] == xs;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "zero_default",
+  "helper": "Lookup",
+  "body": "if k in pos {\n  found := true;\n  at := pos[k];\n} else {\n  found := false;\n  at := 0;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

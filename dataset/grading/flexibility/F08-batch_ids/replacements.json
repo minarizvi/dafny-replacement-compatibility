@@ -1,0 +1,20 @@
+[
+  {
+    "id": "choose_last",
+    "helper": "Choose",
+    "body": "v := xs[|xs|-1];",
+    "rationale": "Process the most recently encountered ID first."
+  },
+  {
+    "id": "choose_minimum",
+    "helper": "Choose",
+    "body": "\nv := xs[0]; var k := 1;\nwhile k < |xs|\n  invariant 1 <= k <= |xs|\n  invariant v in xs\n  invariant forall j :: 0 <= j < k ==> v <= xs[j]\n  decreases |xs| - k\n{ if xs[k] < v { v := xs[k]; } k := k+1; }\n",
+    "rationale": "Choose the smallest ID, enabling ascending processing."
+  },
+  {
+    "id": "reverse_remainder",
+    "helper": "RemoveValue",
+    "body": "\n  rest := [];\n  var i := 0;\n  while i < |xs|\n    invariant 0 <= i <= |xs|\n    invariant |rest| <= i\n    invariant v in xs[..i] ==> |rest| < i\n    invariant forall x :: x in rest <==> x in xs[..i] && x != v\n    decreases |xs| - i\n  {\n    if xs[i] != v { rest := [xs[i]] + rest; }\n    i := i + 1;\n  }\n",
+    "rationale": "Build the remaining work list by prepending."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F10-range_update-P01",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 0 && hi == 0",
+    "body": "mid := 0;",
+    "caller": "var m := IB_Boundary(0,0);",
+    "rationale": "empty range",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F10-range_update-P02",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 0 && hi == 1",
+    "body": "mid := 0;",
+    "caller": "var m := IB_Boundary(0,1);",
+    "rationale": "empty left half",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F10-range_update-P03",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 0 && hi == 1",
+    "body": "mid := 1;",
+    "caller": "var m := IB_Boundary(0,1);",
+    "rationale": "empty right half",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F10-range_update-P04",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 2;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "lower endpoint",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F10-range_update-P05",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 7;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "upper endpoint",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F10-range_update-P06",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 1;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "before range",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F10-range_update-P07",
+    "helper": "SplitPoint",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 8;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "after range",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F16-validation_diagnostics-P01",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {0}",
+    "body": "position := 0;",
+    "caller": "var x := IB_Boundary({0});",
+    "rationale": "single error",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F16-validation_diagnostics-P02",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {0,1}",
+    "body": "position := 1;",
+    "caller": "var x := IB_Boundary({0,1});",
+    "rationale": "last of two errors",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F16-validation_diagnostics-P03",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {1,3,5}",
+    "body": "position := 3;",
+    "caller": "var x := IB_Boundary({1,3,5});",
+    "rationale": "middle error",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F16-validation_diagnostics-P04",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {0,4}",
+    "body": "position := 4;",
+    "caller": "var x := IB_Boundary({0,4});",
+    "rationale": "error in later batch",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F16-validation_diagnostics-P05",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {7}",
+    "body": "position := 7;",
+    "caller": "var x := IB_Boundary({7});",
+    "rationale": "nonzero unique error",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F16-validation_diagnostics-P06",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {1,3}",
+    "body": "position := 2;",
+    "caller": "var x := IB_Boundary({1,3});",
+    "rationale": "valid position reported",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F16-validation_diagnostics-P07",
+    "helper": "PickDiagnostic",
+    "input_constraint": "bad == {0}",
+    "body": "position := -1;",
+    "caller": "var x := IB_Boundary({0});",
+    "rationale": "success sentinel on invalid input",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

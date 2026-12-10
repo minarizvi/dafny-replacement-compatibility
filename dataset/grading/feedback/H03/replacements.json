@@ -1,0 +1,18 @@
+[
+ {
+  "id": "unit",
+  "helper": "Gap",
+  "body": "d := if x < y then -1 else if x > y then 1 else 0;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "sign",
+  "helper": "Clamp",
+  "body": "c := if d > 0 then 1 else if d < 0 then -1 else 0;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

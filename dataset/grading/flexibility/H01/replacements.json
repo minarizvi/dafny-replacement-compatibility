@@ -1,0 +1,18 @@
+[
+ {
+  "id": "swap",
+  "helper": "Gather",
+  "body": "m := b + a;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "any_one",
+  "helper": "Above",
+  "body": "assert forall x :: x in m ==> exists i :: 0 <= i < |m| && m[i] == x;\nif exists i :: 0 <= i < |m| && m[i] > limit {\n  var i :| 0 <= i < |m| && m[i] > limit;\n  assert m[i] in m;\n  o := [m[i]];\n} else {\n  o := [];\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

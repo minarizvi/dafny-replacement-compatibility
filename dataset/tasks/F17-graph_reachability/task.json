@@ -1,0 +1,42 @@
+{
+  "id": "F17-graph_reachability",
+  "family_id": "F17",
+  "entry_point": "Reachable",
+  "title": "Compute the reachable vertices of a finite directed graph",
+  "owner_need": "Compute the reachable vertices of a finite directed graph",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "A finite set of integer vertices, a finite set of directed integer-pair edges whose endpoints are vertices, and a start vertex in the set."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Return exactly the vertices reachable from start by zero or more directed edges. Include start and no unreachable vertex."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "Cycles, self-loops and disconnected vertices are allowed. Edge pairs form a set, so repeated copies do not change the graph."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "The order of frontier exploration is unconstrained. Integer labels have no traversal-priority meaning."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

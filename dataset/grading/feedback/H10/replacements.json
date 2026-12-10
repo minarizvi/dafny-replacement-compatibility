@@ -1,0 +1,10 @@
+[
+ {
+  "id": "after_ties",
+  "helper": "FindPos",
+  "body": "i := 0;\nwhile i < |xs| && xs[i] <= v\n  invariant 0 <= i <= |xs|\n  invariant forall j :: 0 <= j < i ==> xs[j] <= v\n{\n  i := i + 1;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

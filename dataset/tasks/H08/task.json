@@ -1,0 +1,25 @@
+{
+  "id": "H08",
+  "family_id": "H08",
+  "entry_point": "Locate",
+  "title": "Locate a code through a position index",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "complete_target",
+      "text": "Given a finite integer sequence xs and an integer k, return found, which is true exactly when k occurs in xs, and at, which must be a position of k in xs whenever found is true. When found is false, at may be any integer."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions hold at their calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained.",
+  "proof_policy": "Add contracts and ghost proof annotations only. Preserve executable statements and callable interfaces. Do not narrow the declared top-level input domain.",
+  "inputs": {
+    "full": "program.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance, before any evaluated model saw it; automated validation and an AI review; no independent human expert review."
+}

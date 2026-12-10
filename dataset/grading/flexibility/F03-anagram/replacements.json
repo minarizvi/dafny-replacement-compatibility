@@ -1,0 +1,14 @@
+[
+  {
+    "id": "direct_multiset",
+    "helper": "toMultiset",
+    "body": "mset := multiset(s);",
+    "rationale": "Direct conversion implements the same exact multiplicities."
+  },
+  {
+    "id": "direct_equality",
+    "helper": "msetEqual",
+    "body": "equal := s == t;",
+    "rationale": "Direct multiset equality replaces the two scans."
+  }
+]

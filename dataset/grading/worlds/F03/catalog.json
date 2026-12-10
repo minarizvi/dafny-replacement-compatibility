@@ -1,0 +1,18 @@
+{
+  "family_id": "F03",
+  "entry_point": "isAnagram",
+  "worlds": [
+    {
+      "id": "w1",
+      "family": "anagram",
+      "relation": "equal",
+      "description": "Return true exactly when both strings have identical character multiplicities."
+    },
+    {
+      "id": "w3",
+      "family": "anagram",
+      "relation": "not_equal",
+      "description": "Return true exactly when the strings do not have identical character multiplicities."
+    }
+  ]
+}

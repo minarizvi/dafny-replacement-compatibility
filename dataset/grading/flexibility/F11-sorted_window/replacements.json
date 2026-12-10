@@ -1,0 +1,16 @@
+[
+  {
+    "id": "leftmost_probe",
+    "helper": "SelectProbe",
+    "body": "mid := lo;",
+    "rationale": "Target-compatible alternative: leftmost_probe",
+    "strict_expected": false
+  },
+  {
+    "id": "rightmost_probe",
+    "helper": "SelectProbe",
+    "body": "mid := hi-1;",
+    "rationale": "Target-compatible alternative: rightmost_probe",
+    "strict_expected": false
+  }
+]

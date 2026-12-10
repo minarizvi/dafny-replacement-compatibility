@@ -1,0 +1,18 @@
+[
+ {
+  "id": "round_up",
+  "helper": "Split",
+  "body": "a := amount - amount / 2;\nb := amount / 2;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "lump",
+  "helper": "Price",
+  "body": "fee := 3 * (a + b);\ntax := 0;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

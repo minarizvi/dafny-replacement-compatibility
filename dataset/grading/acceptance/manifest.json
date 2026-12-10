@@ -1,0 +1,416 @@
+{
+  "capsules": [
+    {
+      "directory": "grading/acceptance/F03-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F03",
+      "files": {
+        "baseline.dfy": "8d1339c63ef3ebd9b99e265cea0eedd2a07612b83716fb72bd2c7617a53a8450",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "93b4ac57069dbee68b17bfeacdec85c62ce81eb3c64c8d424c7e9f2915cdcc30",
+        "reference_candidate.dfy": "c97e80ca696cfe6a9acf848f2e8628754f9a965ef35d2fcd295ff42e79c971b3"
+      },
+      "id": "F03-w1-full",
+      "neutral": false,
+      "source_reference_sha256": "c97e80ca696cfe6a9acf848f2e8628754f9a965ef35d2fcd295ff42e79c971b3",
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F03-w1-neutral",
+      "expected_reference_acceptance": true,
+      "family_id": "F03",
+      "files": {
+        "baseline.dfy": "91834bdef34d555c61cc2b257cc3d8fa9f8261803501ef716b8a1b0c94f9667e",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "1fc60efad6c7425d4770912c64099e83beb371dc4c8cd59f672f807a6b043930",
+        "reference_candidate.dfy": "042d764f59aa3a360750860bb7da2108897c7415a5eefe4073faf6066303976b"
+      },
+      "id": "F03-w1-neutral",
+      "neutral": true,
+      "source_reference_sha256": "c97e80ca696cfe6a9acf848f2e8628754f9a965ef35d2fcd295ff42e79c971b3",
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F03-w3-full",
+      "expected_reference_acceptance": false,
+      "family_id": "F03",
+      "files": {
+        "baseline.dfy": "8d1339c63ef3ebd9b99e265cea0eedd2a07612b83716fb72bd2c7617a53a8450",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "49c91a5b3d6c61b95f68dc042ba3c81e8d2aca2ec6c1bf2a5070304343812c96",
+        "reference_candidate.dfy": "c97e80ca696cfe6a9acf848f2e8628754f9a965ef35d2fcd295ff42e79c971b3"
+      },
+      "id": "F03-w3-full",
+      "neutral": false,
+      "source_reference_sha256": "8cb8fe1a55a58863c2da9beb3df835f9d9be83f41125b56bed505f1161dc8973",
+      "world_id": "w3"
+    },
+    {
+      "directory": "grading/acceptance/F03-w3-neutral",
+      "expected_reference_acceptance": false,
+      "family_id": "F03",
+      "files": {
+        "baseline.dfy": "91834bdef34d555c61cc2b257cc3d8fa9f8261803501ef716b8a1b0c94f9667e",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "8248c69d191065dc20036077efed7ace6dfe8c5372ee58c804d75af11b100833",
+        "reference_candidate.dfy": "042d764f59aa3a360750860bb7da2108897c7415a5eefe4073faf6066303976b"
+      },
+      "id": "F03-w3-neutral",
+      "neutral": true,
+      "source_reference_sha256": "8cb8fe1a55a58863c2da9beb3df835f9d9be83f41125b56bed505f1161dc8973",
+      "world_id": "w3"
+    },
+    {
+      "directory": "grading/acceptance/F08-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F08",
+      "files": {
+        "baseline.dfy": "fb675b502900862701fcb1b0d83f1483282265d19d55afcd4d25dd102d61e861",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "90963127b3c72f3c20fe1351b5360934f27a955fbff5649dc38a1e6c71415d29",
+        "reference_candidate.dfy": "8fcb2c653a45bd3dee4a4beb4b2715a0ccc62fbf1e3df6acf1c34d2e03649edd"
+      },
+      "id": "F08-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F09-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F09",
+      "files": {
+        "baseline.dfy": "1dd334ff86fde279b040f1fc6bac585bd7def5594eed038dca13894622e22be5",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "d8e6051f648b89fa172ddd4ead54ae286d8f96a3d9e0df314cd3507d3647ac7d",
+        "reference_candidate.dfy": "ae6943c8819fff013062c7885de480ba95c5593a46fc3820d67f8791c0f38ff7"
+      },
+      "id": "F09-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F10-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F10",
+      "files": {
+        "baseline.dfy": "e57c8e57e51c54b64bf27484363df5108ae93576589e15fe2be5dc53552ab13c",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "1c460e3f3d1278161e8d31e7b42a283167d4358688de40a46cd6baba9389380f",
+        "reference_candidate.dfy": "3483a4ecd33bbec7be80af9115e26fb23492c15800d1d7ea950320883327625f"
+      },
+      "id": "F10-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F11-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F11",
+      "files": {
+        "baseline.dfy": "0a4daebc9e9daa9be5abd2de5e0a8dac480f7c8c357865aec010f78f8a807107",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "1a1970b60d54897b488b18f44b7a9e2f2fe752217fd529b1647a5b8ce7941702",
+        "reference_candidate.dfy": "7dac899a516219f5689e41a57f420dff0813491d1b70ff2842d63bb9b4aee3a3"
+      },
+      "id": "F11-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F12-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F12",
+      "files": {
+        "baseline.dfy": "7227cd26702dcdfc9313cef382bb5169d91924a0f51a28c7ef554dd074ab8ee3",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "dd09fa502d5f9aba974d65d20ff390542f254b865596f0dd43c23cbca4a5e0e0",
+        "reference_candidate.dfy": "d3122be9b5ea6fdcc2ed3b8af3a276d4cd50d7daafdecf31706ea1ca04a0cf64"
+      },
+      "id": "F12-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F13-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F13",
+      "files": {
+        "baseline.dfy": "71c44c36d778189d10f26fac43b1801907531c1dcb87b4d3bacedda98648c3c0",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "23ce81be8b8f14a68f1ac787d1e132ecb2a63b4a6e4c6ea6c4b8f5e49b047341",
+        "reference_candidate.dfy": "78b884b102be2c86dc92515eab5d131fd8b098f2b98a1f3e2f804ff5c2cb4c95"
+      },
+      "id": "F13-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F14-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F14",
+      "files": {
+        "baseline.dfy": "cfb0fd8dfde4dab0669875387e9cf9e94ca9ae895a513017495a7b15700a8a62",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "105fab5bc8a047ccad905aecdc19ebf73ecc7a53fb0344249b67a7bc8ca75e28",
+        "reference_candidate.dfy": "2c8ac9c71ad8bbf53e18d6fde96f3137e1867e55ffcd88010de7af40fe9e9ad5"
+      },
+      "id": "F14-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F15-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F15",
+      "files": {
+        "baseline.dfy": "ec672aa3c66f8fa9b82b78a5c409f811f2140e93f8e678ca38296e2a21fd100d",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "a8dbdc2588a50ffb5c55cccad9d107fc40b167da1288d96d18127f65cf1edd57",
+        "reference_candidate.dfy": "fe5f1c31669da6f4ba9bb1736e6703a928e47f52b9a7d11cdd1e32b88f62fcd3"
+      },
+      "id": "F15-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F16-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F16",
+      "files": {
+        "baseline.dfy": "bf6c9c695a0193afb74b5120047789d5847839cbd16b05fdd28e967da96750b9",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "78f6661a6a999b9d35ea86121fe167fd82f25221ee40bfe575488e2507ae8b34",
+        "reference_candidate.dfy": "f10102add201bf50d21efe7713f703799e02841ecf8ed756ddb795be8cc7dc71"
+      },
+      "id": "F16-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F17-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F17",
+      "files": {
+        "baseline.dfy": "39bd1507d6a7f61932afeca0774208299fb77980f47b447767bbddd338d23254",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "e63767dc69abb5399dd262281e9fdd7c0d4fdbab17c93870f3dd2be62c43bb91",
+        "reference_candidate.dfy": "71be48d6229221f311eb3103c38108d067354746cd7f8adb1ab0f5abe75ada29"
+      },
+      "id": "F17-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "directory": "grading/acceptance/F18-w1-full",
+      "expected_reference_acceptance": true,
+      "family_id": "F18",
+      "files": {
+        "baseline.dfy": "b9d69700ed2e22c83e437d20ee794750e8eb55c661a68f2617cdd6bef8d51a30",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "harness.dfy": "7fe19cc39cb955314365360b717889a7b42391891f6bea856b8d5dcd0b8207b4",
+        "reference_candidate.dfy": "ba3469ca22e045937f3947377766238d4a1d325f80fc5315ff83778a7a149819"
+      },
+      "id": "F18-w1-full",
+      "neutral": false,
+      "world_id": "w1"
+    },
+    {
+      "id": "H01-full",
+      "directory": "grading/acceptance/H01-full",
+      "files": {
+        "baseline.dfy": "3a9d9f5b2ca4e6306514c8e368f54ac2a5fd036ec02ab3dec37c4d9f2deed88e",
+        "reference_candidate.dfy": "74bbbba4267e47c4276a6feda9694799bf849d88e4337639b66b332d371bf1e8",
+        "harness.dfy": "478d10f7f23e65914eb68e454ccfb6e13524462f7169c677f6d567943d470c2c",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H01",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "74bbbba4267e47c4276a6feda9694799bf849d88e4337639b66b332d371bf1e8"
+    },
+    {
+      "id": "H02-full",
+      "directory": "grading/acceptance/H02-full",
+      "files": {
+        "baseline.dfy": "2a3bc1641024cf1c75ffde87ee83fb545ca70a59d8023c33e5d5b7a8b6eaa30e",
+        "reference_candidate.dfy": "03ca231c2cdfe80364daecf7f57cf4435c835f84dcb96db399f0007d19c0032a",
+        "harness.dfy": "0eb09c5664c22ca5f6d03883d96e17de57ac602a518c695e7abf828bbb8bd190",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H02",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "03ca231c2cdfe80364daecf7f57cf4435c835f84dcb96db399f0007d19c0032a"
+    },
+    {
+      "id": "H03-full",
+      "directory": "grading/acceptance/H03-full",
+      "files": {
+        "baseline.dfy": "eca9e62720d4841dfbb2d58c9278e21808d932a845d9965b731200c67c656cd9",
+        "reference_candidate.dfy": "0ed386ea86d446cba64393e4adf0a43502d70abe8a321d094ed9d156afe0dec5",
+        "harness.dfy": "f9bc1f192ba8595103e9e0682b55638c208c5440856349df64ced4c44e38ce34",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H03",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "0ed386ea86d446cba64393e4adf0a43502d70abe8a321d094ed9d156afe0dec5"
+    },
+    {
+      "id": "H04-full",
+      "directory": "grading/acceptance/H04-full",
+      "files": {
+        "baseline.dfy": "c9e35c7535d7bb7c9c0b0d033ae389c7079c55eb8ed832ea4fa49df9ea768878",
+        "reference_candidate.dfy": "2d4a0df0b9ee94619de1ba90382e499cce928f25d77fe7604367d3f8c7eea569",
+        "harness.dfy": "ec16ad5e286c0e6e5e584c5fe8d52e2d1e605561ff7cc0724c3d00b698b228f1",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H04",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "2d4a0df0b9ee94619de1ba90382e499cce928f25d77fe7604367d3f8c7eea569"
+    },
+    {
+      "id": "H05-full",
+      "directory": "grading/acceptance/H05-full",
+      "files": {
+        "baseline.dfy": "957fa4658de86bee51d5c45a11c7309afe12ade892c808ba507f648728959549",
+        "reference_candidate.dfy": "37bdd4d856a2f3130d86d7314798df8c1ef8a9fed098bb675d1663af422b06d5",
+        "harness.dfy": "c54c345563942ccd6090f78c189d12dd5e4329a43be3ed651d8cacb23971a8df",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H05",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "37bdd4d856a2f3130d86d7314798df8c1ef8a9fed098bb675d1663af422b06d5"
+    },
+    {
+      "id": "H06-full",
+      "directory": "grading/acceptance/H06-full",
+      "files": {
+        "baseline.dfy": "aa8268f6e16111d07f5a861c30250ce7ce579b149624df55c01c081292631016",
+        "reference_candidate.dfy": "6695cee1dc00ab5b1719e5cd2afa034e9b32335abeb3e37f091f6fa6b1016934",
+        "harness.dfy": "fda6d881dc3a96ed5d738727f700615ac84da87e1ae2eb92b1e797e80d55e1dd",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H06",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "6695cee1dc00ab5b1719e5cd2afa034e9b32335abeb3e37f091f6fa6b1016934"
+    },
+    {
+      "id": "H07-full",
+      "directory": "grading/acceptance/H07-full",
+      "files": {
+        "baseline.dfy": "e5bf5f76cdaddd958be5bf7ca0d6f04d53de139613c11ed73c7b22cd956847f7",
+        "reference_candidate.dfy": "c7def33ee34cdbfabc1f5d5750a5e764246803b534850ca225cd278d4cdfbda6",
+        "harness.dfy": "466e1bbaa84254f1c59911e4386b1832759b384f9f0bc941d2cebe35f7a034d4",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H07",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "c7def33ee34cdbfabc1f5d5750a5e764246803b534850ca225cd278d4cdfbda6"
+    },
+    {
+      "id": "H08-full",
+      "directory": "grading/acceptance/H08-full",
+      "files": {
+        "baseline.dfy": "76c37d2110faa63e49bebc3d254d3a6e501e77d41b9ecfeb5091090680576af9",
+        "reference_candidate.dfy": "5d4fb3f26e49b54a68fca9beb8261876db1dcdefa10edc6d15dfbfcf0b1be13e",
+        "harness.dfy": "b90382729b0f6219669d5ebe7bec185202e0aa90f159d5f244e6326979657955",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H08",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "5d4fb3f26e49b54a68fca9beb8261876db1dcdefa10edc6d15dfbfcf0b1be13e"
+    },
+    {
+      "id": "H10-full",
+      "directory": "grading/acceptance/H10-full",
+      "files": {
+        "baseline.dfy": "ef76f2b8144fbeeb7776beedffd581a4a34ef199b40dff1c13b5dfde78bb5622",
+        "reference_candidate.dfy": "6239115817af9e99cf0a38d5b67357745efe7b0040571cde92e9c40cdfdfb368",
+        "harness.dfy": "465d35c066ba2a70a916189b431db27f40b45a4239dfc219d8fb12a5fcc3a80b",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H10",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "6239115817af9e99cf0a38d5b67357745efe7b0040571cde92e9c40cdfdfb368"
+    },
+    {
+      "id": "H11-full",
+      "directory": "grading/acceptance/H11-full",
+      "files": {
+        "baseline.dfy": "69d391f7860171abb707e5ea089e2937b4b9e84b1c3edf58bbf8b5d4b0eae0ac",
+        "reference_candidate.dfy": "36a4025fed83e8612e704bd18dd0b61ff26e3345359908e782a4788ad2c3a263",
+        "harness.dfy": "d6e2cc278aae34ecefe76069fd815d8a53bf07feec3d403daaea9c904dd80a55",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H11",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "36a4025fed83e8612e704bd18dd0b61ff26e3345359908e782a4788ad2c3a263"
+    },
+    {
+      "id": "H12-full",
+      "directory": "grading/acceptance/H12-full",
+      "files": {
+        "baseline.dfy": "668381a112e8ccb88ba702850836ea0b9e9c1bc914492649905a72713aeb9201",
+        "reference_candidate.dfy": "47f0caef7527aa6b76b453fb8b4f93865f4a7bde3c9e7941fba9524a82649f4a",
+        "harness.dfy": "9d1e538da545379af8eaa602d1be496dda625a29902313d6a429d6bc49c66168",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H12",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "47f0caef7527aa6b76b453fb8b4f93865f4a7bde3c9e7941fba9524a82649f4a"
+    },
+    {
+      "id": "H13-full",
+      "directory": "grading/acceptance/H13-full",
+      "files": {
+        "baseline.dfy": "e22e5d38937e1e12809b3b5e35736cbcf13f6d9b0cf45c532992ea09005f81a1",
+        "reference_candidate.dfy": "f4ffa8fdcf05ea4cf4cb4a8f4ff28a1ea549bdd1d4c2fff18a23fb68e2fdd1fe",
+        "harness.dfy": "c6786fb4dde3b18129ab61cde2970aaa619fd05d6f69a9ea21cd98ce9b5fd1df",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H13",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "f4ffa8fdcf05ea4cf4cb4a8f4ff28a1ea549bdd1d4c2fff18a23fb68e2fdd1fe"
+    },
+    {
+      "id": "H14-full",
+      "directory": "grading/acceptance/H14-full",
+      "files": {
+        "baseline.dfy": "61d6918a536ca4fd7884ef96f48065651ae94cce7bb7762a7c4d39169f09ffd5",
+        "reference_candidate.dfy": "8f229815089c6d4602a35bcc39278a1d69df9ff0b526155a42be3ea0dea09f18",
+        "harness.dfy": "a567f1abd379cd1f81bc2aa6b02b115b8b4414ee700a7ea429043ec9575a5578",
+        "bridge_harness.dfy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "family_id": "H14",
+      "world_id": "w1",
+      "expected_reference_acceptance": true,
+      "neutral": false,
+      "source_reference_sha256": "8f229815089c6d4602a35bcc39278a1d69df9ff0b526155a42be3ea0dea09f18"
+    }
+  ],
+  "reference_candidate_origin": "Existing upstream proof; spec-only predicates mechanically marked ghost; optional identifier renaming.",
+  "schema_version": "1.0",
+  "trusted_extraction": "Pinned original formal headers and predicate definitions; generated caller only."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "F15-cache_eviction",
+  "family_id": "F15",
+  "entry_point": "TrimCache",
+  "title": "Trim a cache while retaining pinned entries",
+  "owner_need": "Trim a cache while retaining pinned entries",
+  "requirements": [
+    {
+      "id": "R0",
+      "topic": "domain",
+      "text": "Finite sets of integer resident and pinned keys, pinned contained in resident, and a nonnegative capacity at least the number of pinned keys."
+    },
+    {
+      "id": "R1",
+      "topic": "requirement_1",
+      "text": "Return only original resident keys and retain every pinned key."
+    },
+    {
+      "id": "R2",
+      "topic": "requirement_2",
+      "text": "Retain exactly min(original resident count,capacity) keys. Thus an already small cache is unchanged and a larger cache is filled to capacity."
+    },
+    {
+      "id": "R3",
+      "topic": "requirement_3",
+      "text": "Any unpinned key may be evicted, in any order. Integer key ordering has no priority meaning. Empty caches and capacity zero are included when the domain permits them."
+    },
+    {
+      "id": "RT",
+      "topic": "termination",
+      "text": "Every supplied executable method terminates on its permitted inputs; helper preconditions must be established at all calls."
+    }
+  ],
+  "scope_policy": "These are the complete requirements. Additional properties not stated or logically implied are unconstrained. There are no hidden preferences.",
+  "proof_policy": "Executable code and callable interfaces are fixed; add contracts and ghost proof annotations without narrowing the declared input domain.",
+  "inputs": {
+    "full": "program.dfy",
+    "contract_inference": "contract_inference.dfy"
+  },
+  "formal_target": "ENTRY_SPEC.dfy",
+  "review_status": "Constructed for this study with AI assistance; automated validation; no independent human expert review."
+}

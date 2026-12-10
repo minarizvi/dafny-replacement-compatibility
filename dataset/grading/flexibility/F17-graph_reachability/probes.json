@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F17-graph_reachability-P01",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {0}",
+    "body": "vertex := 0;",
+    "caller": "var x := IB_Boundary({0});",
+    "rationale": "singleton frontier",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F17-graph_reachability-P02",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {1,9}",
+    "body": "vertex := 9;",
+    "caller": "var x := IB_Boundary({1,9});",
+    "rationale": "largest label first",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F17-graph_reachability-P03",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {-3,0,7}",
+    "body": "vertex := 0;",
+    "caller": "var x := IB_Boundary({-3,0,7});",
+    "rationale": "internal label first",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F17-graph_reachability-P04",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {-8,-2}",
+    "body": "vertex := -2;",
+    "caller": "var x := IB_Boundary({-8,-2});",
+    "rationale": "negative labels",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F17-graph_reachability-P05",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {8}",
+    "body": "vertex := 8;",
+    "caller": "var x := IB_Boundary({8});",
+    "rationale": "nonzero singleton",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F17-graph_reachability-P06",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {1,3}",
+    "body": "vertex := 2;",
+    "caller": "var x := IB_Boundary({1,3});",
+    "rationale": "vertex absent from frontier",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F17-graph_reachability-P07",
+    "helper": "SelectVertex",
+    "input_constraint": "frontier == {}",
+    "body": "vertex := 0;",
+    "caller": "var x := IB_Boundary({});",
+    "rationale": "empty frontier",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

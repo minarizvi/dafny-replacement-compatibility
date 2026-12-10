@@ -1,0 +1,10 @@
+[
+ {
+  "id": "front",
+  "helper": "Note",
+  "body": "if x in seen {\n  s2 := seen;\n} else {\n  s2 := [x] + seen;\n}",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

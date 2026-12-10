@@ -1,0 +1,18 @@
+[
+  {
+    "id": "largest_key",
+    "helper": "ChooseVictim",
+    "body": "var choices := resident-pinned;\nassert resident == (resident-pinned) + pinned;\nassert (resident-pinned) * pinned == {};\nassert |resident| == |resident-pinned| + |pinned|;\nassert choices != {};\n\nvictim :| victim in choices;\nvar remaining := choices;\nwhile remaining != {}\n invariant remaining <= choices\n invariant victim in choices\n decreases |remaining|\n{\n var item :| item in remaining;\n remaining := remaining-{item};\n if victim < item { victim := item; }\n}",
+    "rationale": "Target-compatible alternative: largest_key",
+    "strict_expected": false,
+    "proof_support_revision": "v11-cardinality-difference; executable body unchanged"
+  },
+  {
+    "id": "smallest_magnitude",
+    "helper": "ChooseVictim",
+    "body": "var choices := resident-pinned;\nassert resident == (resident-pinned) + pinned;\nassert (resident-pinned) * pinned == {};\nassert |resident| == |resident-pinned| + |pinned|;\nassert choices != {};\n\nvictim :| victim in choices;\nvar remaining := choices;\nwhile remaining != {}\n invariant remaining <= choices\n invariant victim in choices\n decreases |remaining|\n{\n var item :| item in remaining;\n remaining := remaining-{item};\n if item*item < victim*victim { victim := item; }\n}",
+    "rationale": "Target-compatible alternative: smallest_magnitude",
+    "strict_expected": false,
+    "proof_support_revision": "v11-cardinality-difference; executable body unchanged"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F11-sorted_window-P01",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 0 && hi == 1",
+    "body": "mid := 0;",
+    "caller": "var m := IB_Boundary(0,1);",
+    "rationale": "singleton",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F11-sorted_window-P02",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 0 && hi == 5",
+    "body": "mid := 0;",
+    "caller": "var m := IB_Boundary(0,5);",
+    "rationale": "first probe",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F11-sorted_window-P03",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 0 && hi == 5",
+    "body": "mid := 4;",
+    "caller": "var m := IB_Boundary(0,5);",
+    "rationale": "last probe",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F11-sorted_window-P04",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 3;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "off-centre probe",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F11-sorted_window-P05",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 6;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "internal final probe",
+    "metric_eligible": true,
+    "split": "held_out"
+  },
+  {
+    "id": "F11-sorted_window-P06",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 1;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "before interval",
+    "metric_eligible": false,
+    "split": "control"
+  },
+  {
+    "id": "F11-sorted_window-P07",
+    "helper": "SelectProbe",
+    "input_constraint": "lo == 2 && hi == 7",
+    "body": "mid := 7;",
+    "caller": "var m := IB_Boundary(2,7);",
+    "rationale": "exclusive end",
+    "metric_eligible": false,
+    "split": "control"
+  }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "truncating",
+  "helper": "Split",
+  "body": "h := if total >= 0 then total / 60 else -((-total) / 60);\nm := total - 60 * h;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ },
+ {
+  "id": "carry",
+  "helper": "Shift",
+  "body": "h2 := h + delta / 60;\nm2 := m + delta % 60;",
+  "metric_eligible": true,
+  "split": "heldout",
+  "rationale": "Replacement written to meet what the caller needs; validated against reference, over-tight and reworded contracts."
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "id": "keep_max",
+  "helper": "Gather",
+  "body": "var c := a + b;\nm := [];\nif |c| > 0 {\n  var best := c[0];\n  var i := 1;\n  while i < |c|\n    invariant 1 <= i <= |c|\n    invariant best in c\n    invariant forall q :: 0 <= q < i ==> c[q] <= best\n  {\n    if c[i] > best {\n      best := c[i];\n    }\n    i := i + 1;\n  }\n  assert forall q :: 0 <= q < |c| ==> c[q] <= best;\n  assert forall x :: x in c ==> x <= best;\n  m := [best];\n}\nassert forall x :: x in c <==> x in a || x in b;",
+  "metric_eligible": true,
+  "split": "expanded",
+  "rationale": "Plausible: returns only the highest reading, which is all an alert check needs."
+ }
+]
